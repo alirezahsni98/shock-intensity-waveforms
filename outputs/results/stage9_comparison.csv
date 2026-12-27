@@ -1,0 +1,9 @@
+logger,median_label,cluster_label,n_events,n_agree,n
+bottom,0,0,25,42,50
+bottom,0,1,0,42,50
+bottom,1,0,8,42,50
+bottom,1,1,17,42,50
+top,0,0,11,23,25
+top,0,1,2,23,25
+top,1,0,0,23,25
+top,1,1,12,23,25

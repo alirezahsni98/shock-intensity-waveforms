@@ -1,0 +1,3 @@
+logger,n,dip,p_dip,lr,lr_converged,n_bootstrap,n_at_least_as_large,p_lr,n_bootstrap_not_converged,null,fit_ok,a,loc,scale,null_log_likelihood,start,share_below_trigger,dip_rejects,lr_rejects,groups,n_high,n_high_at_range_end,high_group_mostly_range_end,seconds
+bottom,50,0.04964020958351727,0.47144660766249047,18.39724174736004,True,999,29,0.03,0,skewnorm,True,6.009507523577708,1.021070604054153,1.1863549463619956,-50.779516739555,scipy,0.0025159893622744844,False,True,False,17,6,False,5.6444818414747715
+top,25,0.08438712587924403,0.1459178561412896,9.71649667705757,True,999,10,0.011,0,skewnorm,True,0.4388156885688105,1.9541540856855182,0.6911470096201766,-24.88039750061717,scipy,0.01143598703360833,False,True,False,14,1,False,4.384821943938732

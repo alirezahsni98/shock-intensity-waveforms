@@ -1,0 +1,5 @@
+shuffle,dataset,feature_set,model,scheme,random_state,n_correct,n_samples,accuracy,ci_low,ci_high,true_low,false_high,false_low,true_high,n_permutations,n_at_least_as_good,p_value,shuffled_mean,shuffled_max,floor,seconds
+free,bottom,full_gravity_removed,rf,loocv,0,42,50,0.84,0.7088736934048891,0.9282992328167138,21,4,4,21,999,0,0.001,0.4778978978978979,0.8,0.5,1349.1452889367938
+free,bottom,strict_gravity_removed,rf,loocv,0,37,50,0.74,0.5965523212719342,0.8536994156034455,18,7,6,19,999,0,0.001,0.4788388388388389,0.72,0.5,1349.4352742619812
+free,bottom,nopeak_gravity_removed,rf,loocv,0,35,50,0.7,0.5539176743388218,0.8213821543358532,17,8,7,18,999,7,0.008,0.4777577577577578,0.74,0.5,1342.2866016030312
+free,top,full_gravity_removed,rf,loocv,0,16,25,0.64,0.42520634955384945,0.8202831794163447,9,4,5,7,999,116,0.117,0.4558158158158158,0.84,0.52,663.1727284677327

@@ -1,0 +1,673 @@
+sensor,rest_method,variant,feature,compared_with,n_templates,n_unusable,n_constant,rho_median,rho_q25,rho_q75,rho_real,share_at_least_as_strong,reading
+top,quiet_median,gravity_kept_quantised,crest_factor,raw features,25,0,0,0.9951728318358182,0.9648790720896802,0.996917439404991,0.8540104024104983,0.88,reproduced by scaling
+top,quiet_median,gravity_kept_quantised,kurtosis_mag,raw features,25,0,0,0.6001932479207123,-0.6163352113348722,0.9382488988611772,0.6358915293624114,0.48,partly reproduced
+top,quiet_median,gravity_kept_quantised,skew_mag,raw features,25,0,0,0.7702415602742947,-0.6884050268351535,0.9359567901234568,0.6547413085147152,0.52,reproduced by scaling
+top,quiet_median,gravity_kept_quantised,peak_pos_frac,raw features,25,0,24,-0.8341382531900012,-0.8341382531900012,-0.8341382531900012,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_quantised,frac_above_half_peak,raw features,25,0,14,-0.7675830817115433,-0.8332239716954288,-0.4274865338367295,-0.6618064056718419,0.28,partly reproduced
+top,quiet_median,gravity_kept_quantised,x_energy_share,raw features,25,0,0,0.8847786828171307,-0.5730346332547032,0.9728061897414971,-0.08193883590695321,0.32,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_quantised,y_energy_share,raw features,25,0,0,0.9786172907964856,0.9544753086419752,0.9938345918925872,0.21581073682535565,0.88,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_quantised,z_energy_share,raw features,25,0,0,-0.9901464640115581,-0.9965324578387456,-0.9620066626125161,-0.19426813207986557,1.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_quantised,z_neg_share,raw features,25,0,1,-0.9126506159309518,-0.9587321280469834,0.8599798608032633,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_quantised,dom_freq_hz,raw features,25,0,8,-0.8096982531088625,-0.8501893299052022,-0.3145124535883006,-0.003928902126940723,0.56,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_quantised,spectral_centroid,raw features,25,0,0,-0.8667317445430328,-0.946556911898336,0.2645591347898738,0.7666859153171725,0.16,partly reproduced
+top,quiet_median,gravity_kept_quantised,spectral_entropy,raw features,25,0,0,-0.41079025524211243,-0.8550501791877683,0.7894881216367051,0.6489709679578876,0.36,partly reproduced
+top,quiet_median,gravity_kept_exact,crest_factor,raw features,25,0,0,0.9999999999999999,0.9999999999999999,0.9999999999999999,0.8540104024104983,0.92,reproduced by scaling
+top,quiet_median,gravity_kept_exact,kurtosis_mag,raw features,25,0,0,0.8691804540207773,-0.5921508272412466,0.9976914197768371,0.6358915293624114,0.56,reproduced by scaling
+top,quiet_median,gravity_kept_exact,skew_mag,raw features,25,0,0,0.8245479030396304,-0.5690650250096191,0.9999999999999999,0.6547413085147152,0.56,reproduced by scaling
+top,quiet_median,gravity_kept_exact,peak_pos_frac,raw features,25,0,24,-0.8087630863832213,-0.8087630863832213,-0.8087630863832213,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_exact,frac_above_half_peak,raw features,25,0,14,-0.7784615010263662,-0.840790741050427,-0.6880378699457703,-0.6618064056718419,0.32,partly reproduced
+top,quiet_median,gravity_kept_exact,x_energy_share,raw features,25,0,0,0.9999999999999999,-0.8761061946902654,0.9999999999999999,-0.08193883590695321,0.32,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_exact,y_energy_share,raw features,25,0,0,0.9999999999999999,0.9999999999999999,0.9999999999999999,0.21581073682535565,0.88,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_exact,z_energy_share,raw features,25,0,0,-0.9999999999999999,-0.9999999999999999,-0.9999999999999999,-0.19426813207986557,1.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_exact,z_neg_share,raw features,25,0,1,-0.896202780567668,-0.9580464446760617,0.8601398929304641,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_exact,dom_freq_hz,raw features,25,0,8,-0.8087630863832213,-0.8493711319195874,-0.4703604341917987,-0.003928902126940723,0.6,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_kept_exact,spectral_centroid,raw features,25,0,0,-0.923816852635629,-0.9999999999999999,0.4136206233166602,0.7666859153171725,0.16,partly reproduced
+top,quiet_median,gravity_kept_exact,spectral_entropy,raw features,25,0,0,-0.6175452096960369,-0.8784147749134282,0.8961138899576758,0.6489709679578876,0.36,partly reproduced
+top,quiet_median,gravity_removed_quantised,crest_factor,gravity-removed features,25,0,0,-0.015084204509523705,-0.12306534723974702,0.1885846650073994,0.596268524205528,0.08,exceeds scaling
+top,quiet_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,25,0,0,0.4897609020793816,0.27899825965787,0.6290232251456568,0.5224081650781336,0.48,partly reproduced
+top,quiet_median,gravity_removed_quantised,skew_mag,gravity-removed features,25,0,0,0.5333600351545177,0.43058506305663063,0.6665380162099576,0.5520292466031823,0.44,partly reproduced
+top,quiet_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,25,0,20,0.28345108447515266,-0.1134023029066286,0.3086829273428897,-0.6780799635599035,0.0,exceeds scaling
+top,quiet_median,gravity_removed_quantised,x_energy_share,gravity-removed features,25,0,0,0.005781461748659583,-0.15720355349555812,0.18764491352281482,-0.2104250856389831,0.24,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_quantised,y_energy_share,gravity-removed features,25,0,0,0.0414087803605438,-0.2086386580143212,0.2607527565164895,0.06001154179100798,0.48,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_quantised,z_energy_share,gravity-removed features,25,0,0,-0.03778683150937018,-0.27321780754239794,0.2650183553401094,-0.12579342413884367,0.36,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_quantised,z_neg_share,gravity-removed features,25,0,9,0.8526582322606024,0.8295971569806548,0.8925431296285844,-0.007716077520731516,0.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,25,0,24,-0.3162767476552299,-0.3162767476552299,-0.3162767476552299,0.22536730768322316,0.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,25,0,0,0.11364617617311619,-0.13983054997215424,0.5615340215247576,0.7497595830171445,0.04,exceeds scaling
+top,quiet_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,25,0,0,0.3946707932232076,0.04739887560485913,0.5183195135558002,0.6062704478373626,0.12,partly reproduced
+top,quiet_median,gravity_removed_exact,crest_factor,gravity-removed features,25,0,25,,,,0.596268524205528,0.0,exceeds scaling
+top,quiet_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,25,0,25,,,,0.5224081650781336,0.0,exceeds scaling
+top,quiet_median,gravity_removed_exact,skew_mag,gravity-removed features,25,0,25,,,,0.5520292466031823,0.0,exceeds scaling
+top,quiet_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,25,0,25,,,,-0.6780799635599035,0.0,exceeds scaling
+top,quiet_median,gravity_removed_exact,x_energy_share,gravity-removed features,25,0,25,,,,-0.2104250856389831,0.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_exact,y_energy_share,gravity-removed features,25,0,25,,,,0.06001154179100798,0.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_exact,z_energy_share,gravity-removed features,25,0,25,,,,-0.12579342413884367,0.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_exact,z_neg_share,gravity-removed features,25,0,25,,,,-0.007716077520731516,0.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,25,0,25,,,,0.22536730768322316,0.0,not read (not on the Stage 4 shortlist)
+top,quiet_median,gravity_removed_exact,spectral_centroid,gravity-removed features,25,0,25,,,,0.7497595830171445,0.0,exceeds scaling
+top,quiet_median,gravity_removed_exact,spectral_entropy,gravity-removed features,25,0,25,,,,0.6062704478373626,0.0,exceeds scaling
+top,band_lead_median,gravity_kept_quantised,crest_factor,raw features,25,0,0,0.9940221209111685,0.9648790720896802,0.9976854806894871,0.8540104024104983,0.84,reproduced by scaling
+top,band_lead_median,gravity_kept_quantised,kurtosis_mag,raw features,25,0,0,0.4754731911261679,-0.6163352113348722,0.8946452902518033,0.6358915293624114,0.44,partly reproduced
+top,band_lead_median,gravity_kept_quantised,skew_mag,raw features,25,0,0,0.6226342681522199,-0.5325887263545833,0.9318138091550203,0.6547413085147152,0.48,partly reproduced
+top,band_lead_median,gravity_kept_quantised,peak_pos_frac,raw features,25,0,24,-0.8511742956688829,-0.8511742956688829,-0.8511742956688829,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_quantised,frac_above_half_peak,raw features,25,0,14,-0.7675830817115433,-0.8016132361011702,-0.4274865338367295,-0.6618064056718419,0.24,partly reproduced
+top,band_lead_median,gravity_kept_quantised,x_energy_share,raw features,25,0,0,0.8380276966448919,0.018615474462841657,0.9591060803262785,-0.08193883590695321,0.2,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_quantised,y_energy_share,raw features,25,0,0,0.9812705338357836,0.949511809592871,0.9953777992508169,0.21581073682535565,0.92,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_quantised,z_energy_share,raw features,25,0,0,-0.9919031167154151,-0.9961431614651856,-0.9468208092485549,-0.19426813207986557,1.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_quantised,z_neg_share,raw features,25,0,1,-0.9126506159309518,-0.9563832295100387,0.8849591964669961,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_quantised,dom_freq_hz,raw features,25,0,10,-0.8104800416979597,-0.8505996134337246,-0.5941715629790931,-0.003928902126940723,0.56,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_quantised,spectral_centroid,raw features,25,0,0,-0.8667317445430328,-0.94312720613329,0.3598158495028459,0.7666859153171725,0.16,partly reproduced
+top,band_lead_median,gravity_kept_quantised,spectral_entropy,raw features,25,0,0,-0.13441177037181357,-0.9197232110185871,0.8646371647262678,0.6489709679578876,0.32,partly reproduced
+top,band_lead_median,gravity_kept_exact,crest_factor,raw features,25,0,0,0.9999999999999999,0.9999999999999999,0.9999999999999999,0.8540104024104983,0.88,reproduced by scaling
+top,band_lead_median,gravity_kept_exact,kurtosis_mag,raw features,25,0,0,0.6652558676414004,-0.8668718737976144,0.9999999999999999,0.6358915293624114,0.52,reproduced by scaling
+top,band_lead_median,gravity_kept_exact,skew_mag,raw features,25,0,0,0.7237398999615237,-0.679107348980377,0.9999999999999999,0.6547413085147152,0.52,reproduced by scaling
+top,band_lead_median,gravity_kept_exact,peak_pos_frac,raw features,25,0,24,-0.8322103501812667,-0.8322103501812667,-0.8322103501812667,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_exact,frac_above_half_peak,raw features,25,0,14,-0.7784615010263662,-0.820486718282244,-0.6880378699457703,-0.6618064056718419,0.32,partly reproduced
+top,band_lead_median,gravity_kept_exact,x_energy_share,raw features,25,0,0,0.9999999999999999,0.4721046556367834,0.9999999999999999,-0.08193883590695321,0.24,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_exact,y_energy_share,raw features,25,0,0,0.9999999999999999,0.9999999999999999,0.9999999999999999,0.21581073682535565,0.92,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_exact,z_energy_share,raw features,25,0,0,-0.9999999999999999,-0.9999999999999999,-0.9999999999999999,-0.19426813207986557,1.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_exact,z_neg_share,raw features,25,0,1,-0.8667255748446667,-0.9579962536405028,0.8601398929304641,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_exact,dom_freq_hz,raw features,25,0,10,-0.8087630863832213,-0.820486718282244,-0.4703604341917987,-0.003928902126940723,0.52,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_kept_exact,spectral_centroid,raw features,25,0,0,-0.923816852635629,-0.9999999999999999,0.5275105809926894,0.7666859153171725,0.16,partly reproduced
+top,band_lead_median,gravity_kept_exact,spectral_entropy,raw features,25,0,0,-0.4605617545209696,-0.9168911119661407,0.8430165448249326,0.6489709679578876,0.36,partly reproduced
+top,band_lead_median,gravity_removed_quantised,crest_factor,gravity-removed features,25,0,0,-0.08831485759246893,-0.18055823241156463,0.29188421138915427,0.6024235541328109,0.04,exceeds scaling
+top,band_lead_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,25,0,0,0.5525364265794691,0.3718864715009286,0.6290232251456568,0.5504904891213617,0.52,reproduced by scaling
+top,band_lead_median,gravity_removed_quantised,skew_mag,gravity-removed features,25,0,0,0.5676300578034682,0.43058506305663063,0.6725873237793074,0.5697249576441206,0.48,partly reproduced
+top,band_lead_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,25,0,22,-0.0416435377907981,-0.33332176889539905,0.08164757481337816,-0.6418683936318991,0.0,exceeds scaling
+top,band_lead_median,gravity_removed_quantised,x_energy_share,gravity-removed features,25,0,0,0.07701259151166558,-0.06688513938670798,0.36107357305645704,-0.21542604745490043,0.16,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_quantised,y_energy_share,gravity-removed features,25,0,0,-0.0780374748960672,-0.27021851231540617,0.09971126267504316,0.04039238389779383,0.44,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_quantised,z_energy_share,gravity-removed features,25,0,0,-0.058823687988809895,-0.31110256745019343,0.2650183553401094,-0.11617618987746417,0.4,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_quantised,z_neg_share,gravity-removed features,25,0,9,0.8520811649357203,0.8105975139246383,0.9046648646973507,-0.3582339299948398,0.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,25,0,23,-0.17524762091809198,-0.24576218428666094,-0.10473305754952306,0.07926631341449103,0.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,25,0,0,0.16621704638582577,-0.23207403420695966,0.5615340215247576,0.7374495231625788,0.04,exceeds scaling
+top,band_lead_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,25,0,0,0.3946707932232076,-0.12528913806854133,0.5559191633311287,0.6005001072805349,0.2,partly reproduced
+top,band_lead_median,gravity_removed_exact,crest_factor,gravity-removed features,25,0,25,,,,0.6024235541328109,0.0,exceeds scaling
+top,band_lead_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,25,0,25,,,,0.5504904891213617,0.0,exceeds scaling
+top,band_lead_median,gravity_removed_exact,skew_mag,gravity-removed features,25,0,25,,,,0.5697249576441206,0.0,exceeds scaling
+top,band_lead_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,25,0,25,,,,-0.6418683936318991,0.0,exceeds scaling
+top,band_lead_median,gravity_removed_exact,x_energy_share,gravity-removed features,25,0,25,,,,-0.21542604745490043,0.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_exact,y_energy_share,gravity-removed features,25,0,25,,,,0.04039238389779383,0.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_exact,z_energy_share,gravity-removed features,25,0,25,,,,-0.11617618987746417,0.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_exact,z_neg_share,gravity-removed features,25,0,25,,,,-0.3582339299948398,0.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,25,0,25,,,,0.07926631341449103,0.0,not read (not on the Stage 4 shortlist)
+top,band_lead_median,gravity_removed_exact,spectral_centroid,gravity-removed features,25,0,25,,,,0.7374495231625788,0.0,exceeds scaling
+top,band_lead_median,gravity_removed_exact,spectral_entropy,gravity-removed features,25,0,25,,,,0.6005001072805349,0.0,exceeds scaling
+top,window_median,gravity_kept_quantised,crest_factor,raw features,25,0,0,0.9953703703703703,0.9670331287744447,0.9971022830998648,0.8540104024104983,0.88,reproduced by scaling
+top,window_median,gravity_kept_quantised,kurtosis_mag,raw features,25,0,0,0.7858108119785957,-0.5526427551528732,0.9198377610274059,0.6358915293624114,0.52,reproduced by scaling
+top,window_median,gravity_kept_quantised,skew_mag,raw features,25,0,0,0.7998462581470489,-0.5325887263545833,0.9359567901234568,0.6547413085147152,0.56,reproduced by scaling
+top,window_median,gravity_kept_quantised,peak_pos_frac,raw features,25,0,24,-0.8341382531900012,-0.8341382531900012,-0.8341382531900012,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_quantised,frac_above_half_peak,raw features,25,0,14,-0.7675830817115433,-0.8016132361011702,-0.4274865338367295,-0.6618064056718419,0.24,partly reproduced
+top,window_median,gravity_kept_quantised,x_energy_share,raw features,25,0,0,0.8380276966448919,-0.018185412225725124,0.9477347113227556,-0.08193883590695321,0.24,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_quantised,y_energy_share,raw features,25,0,0,0.9812705338357836,0.949511809592871,0.9963350780764384,0.21581073682535565,0.92,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_quantised,z_energy_share,raw features,25,0,0,-0.9919031167154151,-0.9967175316135998,-0.9468208092485549,-0.19426813207986557,1.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_quantised,z_neg_share,raw features,25,0,1,-0.9122864380602316,-0.9598296297248665,0.8776110466224979,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_quantised,dom_freq_hz,raw features,25,0,10,-0.809854429839625,-0.8380594225189131,-0.39302683640391867,-0.003928902126940723,0.52,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_quantised,spectral_centroid,raw features,25,0,0,-0.6669242658423493,-0.9184185320279558,0.3598158495028459,0.7666859153171725,0.16,partly reproduced
+top,window_median,gravity_kept_quantised,spectral_entropy,raw features,25,0,0,0.14219653179190753,-0.8550501791877683,0.8371913580246912,0.6489709679578876,0.36,partly reproduced
+top,window_median,gravity_kept_exact,crest_factor,raw features,25,0,0,0.9999999999999999,0.9999999999999999,0.9999999999999999,0.8540104024104983,0.92,reproduced by scaling
+top,window_median,gravity_kept_exact,kurtosis_mag,raw features,25,0,0,0.8691804540207773,-0.5921508272412466,0.9999999999999999,0.6358915293624114,0.56,reproduced by scaling
+top,window_median,gravity_kept_exact,skew_mag,raw features,25,0,0,0.8245479030396304,-0.5690650250096191,0.9999999999999999,0.6547413085147152,0.56,reproduced by scaling
+top,window_median,gravity_kept_exact,peak_pos_frac,raw features,25,0,24,-0.8087630863832213,-0.8087630863832213,-0.8087630863832213,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_exact,frac_above_half_peak,raw features,25,0,14,-0.7784615010263662,-0.820486718282244,-0.6880378699457703,-0.6618064056718419,0.32,partly reproduced
+top,window_median,gravity_kept_exact,x_energy_share,raw features,25,0,0,0.9999999999999999,-0.1027318199307426,0.9999999999999999,-0.08193883590695321,0.28,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_exact,y_energy_share,raw features,25,0,0,0.9999999999999999,0.9999999999999999,0.9999999999999999,0.21581073682535565,0.92,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_exact,z_energy_share,raw features,25,0,0,-0.9999999999999999,-0.9999999999999999,-0.9999999999999999,-0.19426813207986557,1.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_exact,z_neg_share,raw features,25,0,1,-0.896202780567668,-0.9541706211243507,0.8601398929304641,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_exact,dom_freq_hz,raw features,25,0,10,-0.7432934962642435,-0.820486718282244,-0.4703604341917987,-0.003928902126940723,0.52,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_kept_exact,spectral_centroid,raw features,25,0,0,-0.8745671412081569,-0.9999999999999999,0.5275105809926894,0.7666859153171725,0.16,partly reproduced
+top,window_median,gravity_kept_exact,spectral_entropy,raw features,25,0,0,0.22970373220469412,-0.8784147749134282,0.8345517506733359,0.6489709679578876,0.4,partly reproduced
+top,window_median,gravity_removed_quantised,crest_factor,gravity-removed features,25,0,0,-0.08831485759246893,-0.18055823241156463,0.1885846650073994,0.5989613497987143,0.04,exceeds scaling
+top,window_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,25,0,0,0.5525364265794691,0.43831932843047255,0.6691133986138038,0.525485680041775,0.6,reproduced by scaling
+top,window_median,gravity_removed_quantised,skew_mag,gravity-removed features,25,0,0,0.5676300578034682,0.43587271784611087,0.6830210674071624,0.5520292466031823,0.56,reproduced by scaling
+top,window_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,25,0,22,0.022748589934439876,-0.009447473928179111,0.11384363867599714,-0.5950907756299094,0.0,exceeds scaling
+top,window_median,gravity_removed_quantised,x_energy_share,gravity-removed features,25,0,0,0.044358727922391816,-0.06688513938670798,0.18764491352281482,-0.20619350256397612,0.2,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_quantised,y_energy_share,gravity-removed features,25,0,0,-0.0780374748960672,-0.25294004711434626,0.09709116428374581,0.02654356656140738,0.44,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_quantised,z_energy_share,gravity-removed features,25,0,0,-0.02157581428527685,-0.2327739470374142,0.2650183553401094,-0.1323331434365817,0.32,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_quantised,z_neg_share,gravity-removed features,25,0,9,0.8526582322606024,0.8105975139246383,0.8946411992367739,-0.09847527169339385,0.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,25,0,22,-0.0342184941809541,-0.175247620918092,0.029959373180133295,0.11728982323020226,0.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,25,0,0,0.3318558550735904,-0.0030893995555632695,0.5760092825249317,0.7412964168671307,0.04,exceeds scaling
+top,window_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,25,0,0,0.3946707932232076,0.08304365239002932,0.5384021613276727,0.5893441155373347,0.2,partly reproduced
+top,window_median,gravity_removed_exact,crest_factor,gravity-removed features,25,0,25,,,,0.5989613497987143,0.0,exceeds scaling
+top,window_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,25,0,25,,,,0.525485680041775,0.0,exceeds scaling
+top,window_median,gravity_removed_exact,skew_mag,gravity-removed features,25,0,25,,,,0.5520292466031823,0.0,exceeds scaling
+top,window_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,25,0,25,,,,-0.5950907756299094,0.0,exceeds scaling
+top,window_median,gravity_removed_exact,x_energy_share,gravity-removed features,25,0,25,,,,-0.20619350256397612,0.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_exact,y_energy_share,gravity-removed features,25,0,25,,,,0.02654356656140738,0.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_exact,z_energy_share,gravity-removed features,25,0,25,,,,-0.1323331434365817,0.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_exact,z_neg_share,gravity-removed features,25,0,25,,,,-0.09847527169339385,0.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,25,0,25,,,,0.11728982323020226,0.0,not read (not on the Stage 4 shortlist)
+top,window_median,gravity_removed_exact,spectral_centroid,gravity-removed features,25,0,25,,,,0.7412964168671307,0.0,exceeds scaling
+top,window_median,gravity_removed_exact,spectral_entropy,gravity-removed features,25,0,25,,,,0.5893441155373347,0.0,exceeds scaling
+top,first3_median,gravity_kept_quantised,crest_factor,raw features,25,0,0,0.9909249074469185,0.6631986555436767,0.9971034022382584,0.8540104024104983,0.72,reproduced by scaling
+top,first3_median,gravity_kept_quantised,kurtosis_mag,raw features,25,0,0,-0.16342270065058728,-0.7651736799865962,0.8775785780979452,0.6358915293624114,0.36,partly reproduced
+top,first3_median,gravity_kept_quantised,skew_mag,raw features,25,0,0,-0.19687337019465959,-0.8853347721566015,0.9126662980482585,0.6547413085147152,0.32,partly reproduced
+top,first3_median,gravity_kept_quantised,peak_pos_frac,raw features,25,0,24,-0.8510098969622468,-0.8510098969622468,-0.8510098969622468,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_quantised,frac_above_half_peak,raw features,25,0,15,-0.6549446715457845,-0.7782334304275133,0.4636085188564883,-0.6618064056718419,0.2,partly reproduced
+top,first3_median,gravity_kept_quantised,x_energy_share,raw features,25,0,0,0.7423056524635864,-0.30139328551830674,0.9553968125579411,-0.08193883590695321,0.28,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_quantised,y_energy_share,raw features,25,0,0,0.9693355024640148,0.9141863161963664,0.9953777992508169,0.21581073682535565,0.8,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_quantised,z_energy_share,raw features,25,0,0,-0.9404071307502979,-0.996717821052374,-0.602047277094425,-0.19426813207986557,0.8,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_quantised,z_neg_share,raw features,25,0,2,-0.8833774741265915,-0.9426814490967932,0.8097763414742437,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_quantised,dom_freq_hz,raw features,25,0,9,-0.772862279237934,-0.8502303107852662,-0.43927303792338646,-0.003928902126940723,0.56,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_quantised,spectral_centroid,raw features,25,0,0,-0.7384139314214289,-0.945764229366502,0.5477386934673367,0.7666859153171725,0.16,partly reproduced
+top,first3_median,gravity_kept_quantised,spectral_entropy,raw features,25,0,0,-0.6190941032450235,-0.9157733416710767,0.601503770576799,0.6489709679578876,0.24,partly reproduced
+top,first3_median,gravity_kept_exact,crest_factor,raw features,25,0,1,0.9999999999999999,0.8807233551365908,0.9999999999999999,0.8540104024104983,0.72,reproduced by scaling
+top,first3_median,gravity_kept_exact,kurtosis_mag,raw features,25,0,1,-0.4647941515967679,-0.9463255098114658,0.9999999999999999,0.6358915293624114,0.4,partly reproduced
+top,first3_median,gravity_kept_exact,skew_mag,raw features,25,0,1,-0.40631011927664484,-0.9157368218545594,0.9999999999999999,0.6547413085147152,0.4,partly reproduced
+top,first3_median,gravity_kept_exact,peak_pos_frac,raw features,25,0,24,-0.8493711319195874,-0.8493711319195874,-0.8493711319195874,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_exact,frac_above_half_peak,raw features,25,0,16,-0.7784615010263662,-0.8087630863832213,0.6794969055356698,-0.6618064056718419,0.2,partly reproduced
+top,first3_median,gravity_kept_exact,x_energy_share,raw features,25,0,1,0.9399769141977683,-0.6258176221623701,0.9999999999999999,-0.08193883590695321,0.28,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_exact,y_energy_share,raw features,25,0,1,0.9999999999999999,0.9834551750673335,0.9999999999999999,0.21581073682535565,0.84,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_exact,z_energy_share,raw features,25,0,1,-0.9999999999999999,-0.9999999999999999,-0.8905348210850327,-0.19426813207986557,0.8,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_exact,z_neg_share,raw features,25,0,3,-0.8850222596662609,-0.9470339751370932,0.48898220623946625,-0.08936301271499618,0.64,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_exact,dom_freq_hz,raw features,25,0,12,-0.8087630863832213,-0.8322103501812667,-0.4703604341917987,-0.003928902126940723,0.4,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_kept_exact,spectral_centroid,raw features,25,0,1,-0.8180069257406695,-0.9999999999999999,0.9051558291650634,0.7666859153171725,0.28,partly reproduced
+top,first3_median,gravity_kept_exact,spectral_entropy,raw features,25,0,1,-0.7006540977298961,-0.9999999999999999,0.744709503655252,0.6489709679578876,0.32,partly reproduced
+top,first3_median,gravity_removed_quantised,crest_factor,gravity-removed features,25,0,0,0.017344385245978748,-0.30243337195828507,0.16137110337691568,0.6320446356578596,0.04,exceeds scaling
+top,first3_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,25,0,0,0.5305338619790396,0.30902860572332524,0.6328189573331141,0.5758799875714035,0.44,partly reproduced
+top,first3_median,gravity_removed_quantised,skew_mag,gravity-removed features,25,0,0,0.5888697304613462,0.3926027635124483,0.6619148649115791,0.5731871619782173,0.52,reproduced by scaling
+top,first3_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,25,0,23,-0.35473061799282013,-0.3917587191227514,-0.3177025168628889,-0.6457034563611462,0.0,exceeds scaling
+top,first3_median,gravity_removed_quantised,x_energy_share,gravity-removed features,25,0,0,0.15443869320797896,-0.22484064549262928,0.31446784438316183,-0.2219657667526385,0.28,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_quantised,y_energy_share,gravity-removed features,25,0,0,-0.0030804783874995847,-0.19722115013508298,0.3022002829322509,0.03423735397051097,0.48,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_quantised,z_energy_share,gravity-removed features,25,0,0,0.047527402716348366,-0.30152939102974013,0.31593156632012526,-0.10502019813426397,0.4,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_quantised,z_neg_share,gravity-removed features,25,0,10,0.8524929243380919,0.842083206264926,0.910753300647198,0.1058008914576262,0.6,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,25,0,24,-0.6373986773264305,-0.6373986773264305,-0.6373986773264305,-0.12359434529879265,0.04,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,25,0,0,0.009639504999641819,-0.26581296080714006,0.3083751447317638,0.7247547739375579,0.04,exceeds scaling
+top,first3_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,25,0,0,0.3434225844004657,-0.025581395348837212,0.5513796859795121,0.608963273430549,0.2,partly reproduced
+top,first3_median,gravity_removed_exact,crest_factor,gravity-removed features,25,0,25,,,,0.6320446356578596,0.0,exceeds scaling
+top,first3_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,25,0,25,,,,0.5758799875714035,0.0,exceeds scaling
+top,first3_median,gravity_removed_exact,skew_mag,gravity-removed features,25,0,25,,,,0.5731871619782173,0.0,exceeds scaling
+top,first3_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,25,0,25,,,,-0.6457034563611462,0.0,exceeds scaling
+top,first3_median,gravity_removed_exact,x_energy_share,gravity-removed features,25,0,25,,,,-0.2219657667526385,0.0,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_exact,y_energy_share,gravity-removed features,25,0,25,,,,0.03423735397051097,0.0,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_exact,z_energy_share,gravity-removed features,25,0,25,,,,-0.10502019813426397,0.0,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_exact,z_neg_share,gravity-removed features,25,0,25,,,,0.1058008914576262,0.0,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,25,0,25,,,,-0.12359434529879265,0.0,not read (not on the Stage 4 shortlist)
+top,first3_median,gravity_removed_exact,spectral_centroid,gravity-removed features,25,0,25,,,,0.7247547739375579,0.0,exceeds scaling
+top,first3_median,gravity_removed_exact,spectral_entropy,gravity-removed features,25,0,25,,,,0.608963273430549,0.0,exceeds scaling
+top,first5_median,gravity_kept_quantised,crest_factor,raw features,25,0,0,0.9909249074469185,0.8093220939440229,0.9976854806894871,0.8540104024104983,0.72,reproduced by scaling
+top,first5_median,gravity_kept_quantised,kurtosis_mag,raw features,25,0,0,0.25742987064599143,-0.8291576381898378,0.8753188576814399,0.6358915293624114,0.32,partly reproduced
+top,first5_median,gravity_kept_quantised,skew_mag,raw features,25,0,0,0.24421341733327087,-0.8157488878410236,0.8745456078071631,0.6547413085147152,0.32,partly reproduced
+top,first5_median,gravity_kept_quantised,peak_pos_frac,raw features,25,0,24,-0.8510098969622468,-0.8510098969622468,-0.8510098969622468,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_quantised,frac_above_half_peak,raw features,25,0,16,-0.4713589810603752,-0.8212841165428897,0.2908794255368758,-0.6618064056718419,0.16,partly reproduced
+top,first5_median,gravity_kept_quantised,x_energy_share,raw features,25,0,0,0.8268005560576199,-0.45181190712717056,0.9553968125579411,-0.08193883590695321,0.32,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_quantised,y_energy_share,raw features,25,0,0,0.9803544641063962,0.949511809592871,0.9951802768325116,0.21581073682535565,0.84,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_quantised,z_energy_share,raw features,25,0,0,-0.9793564787598765,-0.9961479198767335,-0.8988247488525831,-0.19426813207986557,0.84,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_quantised,z_neg_share,raw features,25,0,1,-0.8785613391961224,-0.9368877601146692,0.8564778352048104,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_quantised,dom_freq_hz,raw features,25,0,9,-0.7411065456591522,-0.812872206728696,-0.3895792975926934,-0.003928902126940723,0.56,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_quantised,spectral_centroid,raw features,25,0,0,-0.8436775230880772,-0.9298110296953338,0.5225621394173163,0.7666859153171725,0.24,partly reproduced
+top,first5_median,gravity_kept_quantised,spectral_entropy,raw features,25,0,0,-0.7696456086286595,-0.9193689944789644,0.3036507686549942,0.6489709679578876,0.2,partly reproduced
+top,first5_median,gravity_kept_exact,crest_factor,raw features,25,0,1,0.9999999999999999,0.9155444401692957,0.9999999999999999,0.8540104024104983,0.72,reproduced by scaling
+top,first5_median,gravity_kept_exact,kurtosis_mag,raw features,25,0,1,0.25009619084263185,-0.9999999999999999,0.9999999999999999,0.6358915293624114,0.48,partly reproduced
+top,first5_median,gravity_kept_exact,skew_mag,raw features,25,0,1,0.2512504809542131,-0.9157368218545594,0.9999999999999999,0.6547413085147152,0.48,partly reproduced
+top,first5_median,gravity_kept_exact,peak_pos_frac,raw features,25,0,24,-0.8493711319195874,-0.8493711319195874,-0.8493711319195874,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_exact,frac_above_half_peak,raw features,25,0,16,-0.4703604341917987,-0.8087630863832213,0.6794969055356698,-0.6618064056718419,0.16,partly reproduced
+top,first5_median,gravity_kept_exact,x_energy_share,raw features,25,0,1,0.9999999999999999,0.06848787995382838,0.9999999999999999,-0.08193883590695321,0.24,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_exact,y_energy_share,raw features,25,0,1,0.9999999999999999,0.9992304732589457,0.9999999999999999,0.21581073682535565,0.84,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_exact,z_energy_share,raw features,25,0,1,-0.9999999999999999,-0.9999999999999999,-0.9998076183147363,-0.19426813207986557,0.88,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_exact,z_neg_share,raw features,25,0,2,-0.8606215708804406,-0.946426529952852,0.8246271702621975,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_exact,dom_freq_hz,raw features,25,0,11,-0.7936122937047938,-0.8087630863832213,-0.5378864721237607,-0.003928902126940723,0.44,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_kept_exact,spectral_centroid,raw features,25,0,1,-0.8922662562524046,-0.9999999999999999,0.8739899961523663,0.7666859153171725,0.28,partly reproduced
+top,first5_median,gravity_kept_exact,spectral_entropy,raw features,25,0,1,-0.7110427087341284,-0.9999999999999999,0.6046556367833782,0.6489709679578876,0.24,partly reproduced
+top,first5_median,gravity_removed_quantised,crest_factor,gravity-removed features,25,0,0,0.12706973348435788,-0.330763299922899,0.35769744857199043,0.6005001072805349,0.08,exceeds scaling
+top,first5_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,25,0,0,0.48386799555527654,0.15625018605476382,0.5864208441494024,0.5558761403077341,0.36,partly reproduced
+top,first5_median,gravity_removed_quantised,skew_mag,gravity-removed features,25,0,0,0.5212027756360832,0.3186558516801854,0.6347306454947865,0.5604924127531963,0.48,partly reproduced
+top,first5_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,25,0,23,-0.0969595678334764,-0.253830426452845,0.05991129078589219,-0.6118436816711382,0.0,exceeds scaling
+top,first5_median,gravity_removed_quantised,x_energy_share,gravity-removed features,25,0,0,0.23522595596755505,-0.1278980002742718,0.4126505455177332,-0.2592806356867909,0.0,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_quantised,y_energy_share,gravity-removed features,25,0,0,-0.2276677173448878,-0.473707431892636,-0.0030804783874995847,0.033083285859145425,0.24,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_quantised,z_energy_share,gravity-removed features,25,0,0,0.2487927788792712,-0.22354982107164043,0.42857155566087973,-0.09463358513197413,0.32,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_quantised,z_neg_share,gravity-removed features,25,0,10,0.8513387896883273,0.8309054835012071,0.9108376839598242,-0.1482555868944912,0.0,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,25,0,21,-0.6145453444357922,-0.6405254257568007,-0.5040605212687447,-0.0729699757580458,0.16,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,25,0,0,0.10621861722672846,-0.09299647437308128,0.45608642194774274,0.7197538121216406,0.04,exceeds scaling
+top,first5_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,25,0,0,0.3434225844004657,-0.021952632201632922,0.42225227753169037,0.5974225923168935,0.12,partly reproduced
+top,first5_median,gravity_removed_exact,crest_factor,gravity-removed features,25,0,25,,,,0.6005001072805349,0.0,exceeds scaling
+top,first5_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,25,0,25,,,,0.5558761403077341,0.0,exceeds scaling
+top,first5_median,gravity_removed_exact,skew_mag,gravity-removed features,25,0,25,,,,0.5604924127531963,0.0,exceeds scaling
+top,first5_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,25,0,25,,,,-0.6118436816711382,0.0,exceeds scaling
+top,first5_median,gravity_removed_exact,x_energy_share,gravity-removed features,25,0,25,,,,-0.2592806356867909,0.0,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_exact,y_energy_share,gravity-removed features,25,0,25,,,,0.033083285859145425,0.0,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_exact,z_energy_share,gravity-removed features,25,0,25,,,,-0.09463358513197413,0.0,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_exact,z_neg_share,gravity-removed features,25,0,25,,,,-0.1482555868944912,0.0,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,25,0,25,,,,-0.0729699757580458,0.0,not read (not on the Stage 4 shortlist)
+top,first5_median,gravity_removed_exact,spectral_centroid,gravity-removed features,25,0,25,,,,0.7197538121216406,0.0,exceeds scaling
+top,first5_median,gravity_removed_exact,spectral_entropy,gravity-removed features,25,0,25,,,,0.5974225923168935,0.0,exceeds scaling
+top,first8_median,gravity_kept_quantised,crest_factor,raw features,25,0,0,0.9920834322802549,0.8029324607315298,0.9988440047998071,0.8540104024104983,0.72,reproduced by scaling
+top,first8_median,gravity_kept_quantised,kurtosis_mag,raw features,25,0,0,0.5364915202960466,-0.8763488132107616,0.8911997084166745,0.6358915293624114,0.48,partly reproduced
+top,first8_median,gravity_kept_quantised,skew_mag,raw features,25,0,0,0.6062729128764749,-0.7798961440053801,0.8762567672080432,0.6547413085147152,0.48,partly reproduced
+top,first8_median,gravity_kept_quantised,peak_pos_frac,raw features,25,0,24,-0.8511742956688829,-0.8511742956688829,-0.8511742956688829,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_quantised,frac_above_half_peak,raw features,25,0,13,-0.3406025740176631,-0.8131415109473719,0.30326055884888153,-0.6618064056718419,0.16,partly reproduced
+top,first8_median,gravity_kept_quantised,x_energy_share,raw features,25,0,0,0.7233438852439361,-0.5730346332547032,0.9591060803262785,-0.08193883590695321,0.32,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_quantised,y_energy_share,raw features,25,0,0,0.9804981839468925,0.9398159338997646,0.9953777992508169,0.21581073682535565,0.84,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_quantised,z_energy_share,raw features,25,0,0,-0.9764369647496935,-0.9957596607150863,-0.9327666151468317,-0.19426813207986557,0.84,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_quantised,z_neg_share,raw features,25,0,0,-0.8511742956688829,-0.9468005820264787,0.8714114950721275,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_quantised,dom_freq_hz,raw features,25,0,9,-0.7083098162084831,-0.8262067732537869,0.021238350371865555,-0.003928902126940723,0.48,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_quantised,spectral_centroid,raw features,25,0,0,-0.9097965167686562,-0.9588723870579497,0.8898311026447734,0.7666859153171725,0.28,partly reproduced
+top,first8_median,gravity_kept_quantised,spectral_entropy,raw features,25,0,0,-0.7781425130574985,-0.9348086927369095,0.6805877803557617,0.6489709679578876,0.28,partly reproduced
+top,first8_median,gravity_kept_exact,crest_factor,raw features,25,0,1,0.9999999999999999,0.8518661023470564,0.9999999999999999,0.8540104024104983,0.72,reproduced by scaling
+top,first8_median,gravity_kept_exact,kurtosis_mag,raw features,25,0,1,0.8126202385532897,-0.9994228549442092,0.9999999999999999,0.6358915293624114,0.52,reproduced by scaling
+top,first8_median,gravity_kept_exact,skew_mag,raw features,25,0,1,0.6717968449403615,-0.7664486340900346,0.9999999999999999,0.6547413085147152,0.48,partly reproduced
+top,first8_median,gravity_kept_exact,peak_pos_frac,raw features,25,0,24,-0.8322103501812667,-0.8322103501812667,-0.8322103501812667,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_exact,frac_above_half_peak,raw features,25,0,16,0.028312371063986236,-0.8087630863832213,0.6794969055356698,-0.6618064056718419,0.16,partly reproduced
+top,first8_median,gravity_kept_exact,x_energy_share,raw features,25,0,1,0.9996152366294728,-0.587533666794921,0.9999999999999999,-0.08193883590695321,0.32,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_exact,y_energy_share,raw features,25,0,1,0.9999999999999999,0.9999999999999999,0.9999999999999999,0.21581073682535565,0.84,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_exact,z_energy_share,raw features,25,0,1,-0.9999999999999999,-0.9999999999999999,-0.9999999999999999,-0.19426813207986557,0.84,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_exact,z_neg_share,raw features,25,0,1,-0.854996351400014,-0.9313103932416589,0.8493711319195874,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_exact,dom_freq_hz,raw features,25,0,13,-0.8087630863832213,-0.8365005456158469,-0.48898220623946625,-0.003928902126940723,0.36,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_kept_exact,spectral_centroid,raw features,25,0,1,-0.9242016160061561,-0.9999999999999999,0.8826471719892266,0.7666859153171725,0.28,partly reproduced
+top,first8_median,gravity_kept_exact,spectral_entropy,raw features,25,0,1,-0.7225856098499421,-0.9999999999999999,0.8512889572912659,0.6489709679578876,0.28,partly reproduced
+top,first8_median,gravity_removed_quantised,crest_factor,gravity-removed features,25,0,0,0.028163655702625145,-0.2107923724593248,0.3055290776359928,0.6078092053191834,0.08,exceeds scaling
+top,first8_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,25,0,0,0.3184271395528142,-0.11882747885491157,0.6512262265066484,0.5535680040850031,0.4,partly reproduced
+top,first8_median,gravity_removed_quantised,skew_mag,gravity-removed features,25,0,0,0.5888697304613462,-0.1509724881235106,0.6723305782794564,0.5547220721963686,0.52,reproduced by scaling
+top,first8_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,25,0,24,-0.34040395878489876,-0.34040395878489876,-0.34040395878489876,-0.6435007658646278,0.0,exceeds scaling
+top,first8_median,gravity_removed_quantised,x_energy_share,gravity-removed features,25,0,0,0.15443869320797896,-0.1561598649111727,0.36121822267760995,-0.2588959463163357,0.08,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_quantised,y_energy_share,gravity-removed features,25,0,0,-0.19722115013508298,-0.43775372902106663,0.24332805113809858,0.10194268317062252,0.36,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_quantised,z_energy_share,gravity-removed features,25,0,0,0.21194606583329237,-0.2788369423505655,0.38825575381459176,-0.10232737254107771,0.4,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_quantised,z_neg_share,gravity-removed features,25,0,9,0.8564769927551925,0.840916590555068,0.9248570947489322,-0.2834300091611511,0.0,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,25,0,22,-0.7312857256727763,-0.7363032526356486,-0.6547309356098525,0.017177519177120334,0.0,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,25,0,0,-0.13133065931152324,-0.26890504143465377,0.5435966903990184,0.7497595830171445,0.08,exceeds scaling
+top,first8_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,25,0,0,0.1644108453635801,-0.4485550465153049,0.5802479931583562,0.632429325028315,0.2,partly reproduced
+top,first8_median,gravity_removed_exact,crest_factor,gravity-removed features,25,0,25,,,,0.6078092053191834,0.0,exceeds scaling
+top,first8_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,25,0,25,,,,0.5535680040850031,0.0,exceeds scaling
+top,first8_median,gravity_removed_exact,skew_mag,gravity-removed features,25,0,25,,,,0.5547220721963686,0.0,exceeds scaling
+top,first8_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,25,0,25,,,,-0.6435007658646278,0.0,exceeds scaling
+top,first8_median,gravity_removed_exact,x_energy_share,gravity-removed features,25,0,25,,,,-0.2588959463163357,0.0,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_exact,y_energy_share,gravity-removed features,25,0,25,,,,0.10194268317062252,0.0,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_exact,z_energy_share,gravity-removed features,25,0,25,,,,-0.10232737254107771,0.0,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_exact,z_neg_share,gravity-removed features,25,0,25,,,,-0.2834300091611511,0.0,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,25,0,25,,,,0.017177519177120334,0.0,not read (not on the Stage 4 shortlist)
+top,first8_median,gravity_removed_exact,spectral_centroid,gravity-removed features,25,0,25,,,,0.7497595830171445,0.0,exceeds scaling
+top,first8_median,gravity_removed_exact,spectral_entropy,gravity-removed features,25,0,25,,,,0.632429325028315,0.0,exceeds scaling
+top,before_peak_median,gravity_kept_quantised,crest_factor,raw features,25,0,0,0.9901648367788007,0.756549041382829,0.9990345812802722,0.8540104024104983,0.68,reproduced by scaling
+top,before_peak_median,gravity_kept_quantised,kurtosis_mag,raw features,25,0,0,0.594563342454759,-0.8190591905780238,0.8916731580078034,0.6358915293624114,0.48,partly reproduced
+top,before_peak_median,gravity_kept_quantised,skew_mag,raw features,25,0,0,0.6435587440162913,-0.6354170922666063,0.8951427033697016,0.6547413085147152,0.48,partly reproduced
+top,before_peak_median,gravity_kept_quantised,peak_pos_frac,raw features,25,0,24,-0.8511742956688829,-0.8511742956688829,-0.8511742956688829,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_quantised,frac_above_half_peak,raw features,25,0,16,-0.3411294160732452,-0.7736779571123543,-0.028345108447515262,-0.6618064056718419,0.16,partly reproduced
+top,before_peak_median,gravity_kept_quantised,x_energy_share,raw features,25,0,0,0.7233438852439361,-0.6400617997470407,0.9591060803262785,-0.08193883590695321,0.36,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_quantised,y_energy_share,raw features,25,0,0,0.9639353046787,0.9347199711116333,0.9951802768325116,0.21581073682535565,0.84,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_quantised,z_energy_share,raw features,25,0,0,-0.9677925888110678,-0.9961479198767335,-0.8988247488525831,-0.19426813207986557,0.84,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_quantised,z_neg_share,raw features,25,0,0,-0.8511742956688829,-0.9305407647076274,0.8714114950721275,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_quantised,dom_freq_hz,raw features,25,0,10,-0.7413207795985207,-0.8380594225189131,-0.27363107535832176,-0.003928902126940723,0.48,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_quantised,spectral_centroid,raw features,25,0,0,-0.8738651891826932,-0.9424085364254582,0.8271610478564686,0.7666859153171725,0.32,partly reproduced
+top,before_peak_median,gravity_kept_quantised,spectral_entropy,raw features,25,0,0,-0.7696456086286595,-0.9137140153564512,0.7182860393814179,0.6489709679578876,0.28,partly reproduced
+top,before_peak_median,gravity_kept_exact,crest_factor,raw features,25,0,1,0.9999999999999999,0.8986148518661021,0.9999999999999999,0.8540104024104983,0.72,reproduced by scaling
+top,before_peak_median,gravity_kept_exact,kurtosis_mag,raw features,25,0,1,0.8099268949595998,-0.9001539053482108,0.9999999999999999,0.6358915293624114,0.56,reproduced by scaling
+top,before_peak_median,gravity_kept_exact,skew_mag,raw features,25,0,1,0.7664486340900345,-0.6577529819161215,0.9999999999999999,0.6547413085147152,0.48,partly reproduced
+top,before_peak_median,gravity_kept_exact,peak_pos_frac,raw features,25,0,24,-0.8322103501812667,-0.8322103501812667,-0.8322103501812667,-0.08813545251590468,0.04,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_exact,frac_above_half_peak,raw features,25,0,18,-0.740464585919647,-0.8495254927421687,0.353904638299828,-0.6618064056718419,0.16,partly reproduced
+top,before_peak_median,gravity_kept_exact,x_energy_share,raw features,25,0,1,0.9195844555598307,-0.9722970373220468,0.9999999999999999,-0.08193883590695321,0.36,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_exact,y_energy_share,raw features,25,0,1,0.9999999999999999,0.9998076183147363,0.9999999999999999,0.21581073682535565,0.84,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_exact,z_energy_share,raw features,25,0,1,-0.9999999999999999,-0.9999999999999999,-0.9999999999999999,-0.19426813207986557,0.84,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_exact,z_neg_share,raw features,25,0,1,-0.854996351400014,-0.9404526593141715,0.8493711319195874,-0.08936301271499618,0.6,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_exact,dom_freq_hz,raw features,25,0,13,-0.7936122937047938,-0.8263068725349489,-0.4377583308917856,-0.003928902126940723,0.36,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_kept_exact,spectral_centroid,raw features,25,0,1,-0.8922662562524046,-0.9999999999999999,0.8855328972681801,0.7666859153171725,0.32,partly reproduced
+top,before_peak_median,gravity_kept_exact,spectral_entropy,raw features,25,0,1,-0.7156598691804539,-0.9999999999999999,0.703347441323586,0.6489709679578876,0.28,partly reproduced
+top,before_peak_median,gravity_removed_quantised,crest_factor,gravity-removed features,25,0,0,-0.10239643674660419,-0.2107923724593248,0.3116431801674448,0.5989613497987143,0.08,exceeds scaling
+top,before_peak_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,25,0,0,0.26689841637697953,0.010416694574943548,0.5864208441494024,0.5593383446418307,0.32,partly reproduced
+top,before_peak_median,gravity_removed_quantised,skew_mag,gravity-removed features,25,0,0,0.42237223543494823,-0.14390470653533124,0.6830210674071624,0.5601077233827412,0.44,partly reproduced
+top,before_peak_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,25,0,22,-0.3404697182675532,-0.37648789985218967,-0.04320356241867296,-0.6214288771183268,0.0,exceeds scaling
+top,before_peak_median,gravity_removed_quantised,x_energy_share,gravity-removed features,25,0,0,0.2732389647157135,-0.07065641805488707,0.4125941742029692,-0.2569724994640598,0.08,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_quantised,y_energy_share,gravity-removed features,25,0,0,-0.2086386580143212,-0.4212358038135616,0.27139554830847107,0.07655318472058069,0.32,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_quantised,z_energy_share,gravity-removed features,25,0,0,0.2450318394053699,-0.21875026047666932,0.38541769927291125,-0.11271398554336755,0.4,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_quantised,z_neg_share,gravity-removed features,25,0,10,0.8626152914770672,0.8309054835012071,0.9109267183950183,-0.32119498658846957,0.0,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,25,0,21,-0.643652174187171,-0.6727594481855639,-0.622593044381555,0.017177519177120334,0.0,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,25,0,0,0.1279876733500176,-0.23068178391593475,0.559800424250515,0.722831327085282,0.08,exceeds scaling
+top,before_peak_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,25,0,0,0.31479335650830437,-0.25964537090087914,0.5760041581020117,0.6316599462874044,0.24,partly reproduced
+top,before_peak_median,gravity_removed_exact,crest_factor,gravity-removed features,25,0,25,,,,0.5989613497987143,0.0,exceeds scaling
+top,before_peak_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,25,0,25,,,,0.5593383446418307,0.0,exceeds scaling
+top,before_peak_median,gravity_removed_exact,skew_mag,gravity-removed features,25,0,25,,,,0.5601077233827412,0.0,exceeds scaling
+top,before_peak_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,25,0,25,,,,0.037885012916407064,0.0,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,25,0,25,,,,-0.6214288771183268,0.0,exceeds scaling
+top,before_peak_median,gravity_removed_exact,x_energy_share,gravity-removed features,25,0,25,,,,-0.2569724994640598,0.0,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_exact,y_energy_share,gravity-removed features,25,0,25,,,,0.07655318472058069,0.0,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_exact,z_energy_share,gravity-removed features,25,0,25,,,,-0.11271398554336755,0.0,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_exact,z_neg_share,gravity-removed features,25,0,25,,,,-0.32119498658846957,0.0,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,25,0,25,,,,0.017177519177120334,0.0,not read (not on the Stage 4 shortlist)
+top,before_peak_median,gravity_removed_exact,spectral_centroid,gravity-removed features,25,0,25,,,,0.722831327085282,0.0,exceeds scaling
+top,before_peak_median,gravity_removed_exact,spectral_entropy,gravity-removed features,25,0,25,,,,0.6316599462874044,0.0,exceeds scaling
+bottom,quiet_median,gravity_kept_quantised,crest_factor,raw features,50,0,0,0.9958299504437125,0.9655233953790816,0.9983172960842354,0.9251050612960958,0.86,reproduced by scaling
+bottom,quiet_median,gravity_kept_quantised,kurtosis_mag,raw features,50,0,0,0.5817071461948696,-0.43356979381867716,0.9379883969212928,0.7404010138608684,0.44,partly reproduced
+bottom,quiet_median,gravity_kept_quantised,skew_mag,raw features,50,0,0,0.7401273633012997,-0.05960135162706521,0.9119665201793565,0.7718573713933891,0.5,reproduced by scaling
+bottom,quiet_median,gravity_kept_quantised,peak_pos_frac,raw features,50,0,38,-0.3397239555082159,-0.49014411609268066,0.25813479352510915,-0.23536854843452445,0.14,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_quantised,frac_above_half_peak,raw features,50,0,2,-0.7411542346181874,-0.873966566576264,-0.3397198475170585,-0.7754701378497194,0.4,partly reproduced
+bottom,quiet_median,gravity_kept_quantised,x_energy_share,raw features,50,0,0,0.7315671623240281,-0.8403107269311236,0.9615052587667372,-0.06579421346496658,0.32,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_quantised,y_energy_share,raw features,50,0,0,0.9686452779798811,-0.2901515091353897,0.9930108395739797,0.05191499617199188,0.72,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_quantised,z_energy_share,raw features,50,0,0,-0.9329808181353814,-0.9925361535397184,0.9637483010194042,-0.06824348710490329,0.64,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_quantised,z_neg_share,raw features,50,0,1,-0.8384627669146745,-0.9633764623048704,0.8906184757531265,-0.28729346783662685,0.58,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_quantised,dom_freq_hz,raw features,50,0,18,-0.6611174090058768,-0.8174924088510284,-0.39159076568182494,-0.1685739043974113,0.5,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_quantised,spectral_centroid,raw features,50,0,0,-0.5098789262941901,-0.8329469394073694,0.714611032111247,0.5966142437045838,0.3,partly reproduced
+bottom,quiet_median,gravity_kept_quantised,spectral_entropy,raw features,50,0,0,0.004614965345016809,-0.8550303779242541,0.8025392778995585,0.627878501343776,0.4,partly reproduced
+bottom,quiet_median,gravity_kept_exact,crest_factor,raw features,50,0,0,1.0,0.9948607108549472,1.0,0.9251050612960958,0.88,reproduced by scaling
+bottom,quiet_median,gravity_kept_exact,kurtosis_mag,raw features,50,0,0,0.7321325648414987,-0.7406099903938521,0.9997118155619598,0.7404010138608684,0.5,reproduced by scaling
+bottom,quiet_median,gravity_kept_exact,skew_mag,raw features,50,0,0,0.7598943323727185,-0.053146013448607116,0.9998318924111431,0.7718573713933891,0.5,reproduced by scaling
+bottom,quiet_median,gravity_kept_exact,peak_pos_frac,raw features,50,0,41,-0.339519918732522,-0.8207503420159559,-0.339519918732522,-0.23536854843452445,0.14,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_exact,frac_above_half_peak,raw features,50,0,5,-0.7644854742542997,-0.8821258489856235,-0.3395906446824054,-0.7754701378497194,0.44,partly reproduced
+bottom,quiet_median,gravity_kept_exact,x_energy_share,raw features,50,0,0,1.0,-0.9800192122958694,1.0,-0.06579421346496658,0.32,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_exact,y_energy_share,raw features,50,0,0,1.0,-0.17324687800192123,1.0,0.05191499617199188,0.74,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_exact,z_energy_share,raw features,50,0,0,-1.0,-1.0,0.9938760806916427,-0.06824348710490329,0.64,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_exact,z_neg_share,raw features,50,0,3,-0.8551421001958548,-0.9533889030162638,0.8565699229174857,-0.28729346783662685,0.6,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_exact,dom_freq_hz,raw features,50,0,21,-0.6679142984593572,-0.8207503420159559,-0.6375610949986736,-0.1685739043974113,0.5,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_kept_exact,spectral_centroid,raw features,50,0,0,-0.5348222862632085,-0.9999759846301634,0.7545389048991356,0.5966142437045838,0.32,partly reproduced
+bottom,quiet_median,gravity_kept_exact,spectral_entropy,raw features,50,0,0,-0.04034582132564842,-0.9672670509125841,0.9847982708933719,0.627878501343776,0.42,partly reproduced
+bottom,quiet_median,gravity_removed_quantised,crest_factor,gravity-removed features,50,0,0,0.14091568248268443,0.0029803924181399707,0.32776580213391576,0.8158482469655857,0.0,exceeds scaling
+bottom,quiet_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,50,0,0,0.1735222555059091,-0.025754670089078373,0.4123224698264778,0.7542322061805111,0.04,exceeds scaling
+bottom,quiet_median,gravity_removed_quantised,skew_mag,gravity-removed features,50,0,0,0.18642799214017108,-0.022074901165205725,0.5309481269363895,0.7637411509002654,0.06,exceeds scaling
+bottom,quiet_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,50,0,46,-0.00987075638610703,-0.26187129626230504,0.25214227112988113,-0.2506891368086151,0.02,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,50,0,30,-0.07300330162739761,-0.3197023593255344,0.018350992089919037,-0.6320470433495896,0.0,exceeds scaling
+bottom,quiet_median,gravity_removed_quantised,x_energy_share,gravity-removed features,50,0,0,-0.09732730192676362,-0.3258682905689575,0.05171020314640979,-0.2745107475662401,0.32,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_quantised,y_energy_share,gravity-removed features,50,0,0,0.05317721417939237,-0.13234686955698394,0.18128742242578905,-0.02247568751941924,0.38,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_quantised,z_energy_share,gravity-removed features,50,0,0,-0.0206240364774352,-0.1556073307204204,0.24813123085376304,0.06665866298494424,0.42,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_quantised,z_neg_share,gravity-removed features,50,0,24,0.9088081582809291,0.6729309362734002,0.9333033592675699,-0.17138799904923718,0.0,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,50,0,39,-0.00426825053384353,-0.2196887641708816,0.3060800406025095,0.22234474035365487,0.08,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,50,0,0,-0.11841042300070719,-0.22531946182317805,0.14960758704865812,0.6020410656911104,0.06,exceeds scaling
+bottom,quiet_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,50,0,0,0.010748830366972988,-0.20863191346775584,0.30178776698570103,0.6341697728502802,0.06,exceeds scaling
+bottom,quiet_median,gravity_removed_exact,crest_factor,gravity-removed features,50,0,50,,,,0.8158482469655857,0.0,exceeds scaling
+bottom,quiet_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,50,0,50,,,,0.7542322061805111,0.0,exceeds scaling
+bottom,quiet_median,gravity_removed_exact,skew_mag,gravity-removed features,50,0,50,,,,0.7637411509002654,0.0,exceeds scaling
+bottom,quiet_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,50,0,50,,,,-0.2506891368086151,0.0,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,50,0,50,,,,-0.6320470433495896,0.0,exceeds scaling
+bottom,quiet_median,gravity_removed_exact,x_energy_share,gravity-removed features,50,0,50,,,,-0.2745107475662401,0.0,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_exact,y_energy_share,gravity-removed features,50,0,50,,,,-0.02247568751941924,0.0,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_exact,z_energy_share,gravity-removed features,50,0,50,,,,0.06665866298494424,0.0,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_exact,z_neg_share,gravity-removed features,50,0,50,,,,-0.17138799904923718,0.0,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,50,0,50,,,,0.22234474035365487,0.0,not read (not on the Stage 4 shortlist)
+bottom,quiet_median,gravity_removed_exact,spectral_centroid,gravity-removed features,50,0,50,,,,0.6020410656911104,0.0,exceeds scaling
+bottom,quiet_median,gravity_removed_exact,spectral_entropy,gravity-removed features,50,0,50,,,,0.6341697728502802,0.0,exceeds scaling
+bottom,band_lead_median,gravity_kept_quantised,crest_factor,raw features,50,0,0,0.9943994216415079,0.9734748557718129,0.9982151871527265,0.9251050612960958,0.84,reproduced by scaling
+bottom,band_lead_median,gravity_kept_quantised,kurtosis_mag,raw features,50,0,0,0.5086725815002368,-0.6703849417201772,0.9406053413130556,0.7404010138608684,0.46,partly reproduced
+bottom,band_lead_median,gravity_kept_quantised,skew_mag,raw features,50,0,0,0.6900149482144153,-0.3097063820827178,0.9428591631401156,0.7718573713933891,0.44,partly reproduced
+bottom,band_lead_median,gravity_kept_quantised,peak_pos_frac,raw features,50,0,39,-0.339691275997199,-0.3947075492512384,0.3220156223672297,-0.23536854843452445,0.12,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_quantised,frac_above_half_peak,raw features,50,0,5,-0.7225393171276091,-0.8806255632110053,-0.3398028837541506,-0.7754701378497194,0.42,partly reproduced
+bottom,band_lead_median,gravity_kept_quantised,x_energy_share,raw features,50,0,0,0.7296974238712675,-0.6808304016927818,0.9530879951372897,-0.06579421346496658,0.32,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_quantised,y_energy_share,raw features,50,0,0,0.9489902118028173,-0.766353369584555,0.9851992449570991,0.05191499617199188,0.7,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_quantised,z_energy_share,raw features,50,0,0,-0.9263519687354564,-0.9894962105224802,0.9434046179003489,-0.06824348710490329,0.68,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_quantised,z_neg_share,raw features,50,0,3,-0.88132013157578,-0.9643592174356848,0.9080096905535187,-0.28729346783662685,0.56,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_quantised,dom_freq_hz,raw features,50,0,20,-0.6197190004854007,-0.7525514403687135,-0.13424620004185422,-0.1685739043974113,0.44,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_quantised,spectral_centroid,raw features,50,0,0,0.029370059188279368,-0.9179085445527088,0.7196676112798834,0.5966142437045838,0.36,partly reproduced
+bottom,band_lead_median,gravity_kept_quantised,spectral_entropy,raw features,50,0,0,0.08263925746045567,-0.8625498489171182,0.8250944610186043,0.627878501343776,0.42,partly reproduced
+bottom,band_lead_median,gravity_kept_exact,crest_factor,raw features,50,0,0,1.0,0.9996157540826129,1.0,0.9251050612960958,0.94,reproduced by scaling
+bottom,band_lead_median,gravity_kept_exact,kurtosis_mag,raw features,50,0,0,0.39899135446685885,-0.904899135446686,0.9999039385206533,0.7404010138608684,0.46,partly reproduced
+bottom,band_lead_median,gravity_kept_exact,skew_mag,raw features,50,0,0,0.6685878962536023,-0.8042267050912585,0.9987512007684919,0.7718573713933891,0.46,partly reproduced
+bottom,band_lead_median,gravity_kept_exact,peak_pos_frac,raw features,50,0,42,-0.339519918732522,-0.4598275245533805,-0.04243998984156527,-0.23536854843452445,0.12,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_exact,frac_above_half_peak,raw features,50,0,7,-0.7851589289487658,-0.9173257965515582,-0.3395906446824054,-0.7754701378497194,0.46,partly reproduced
+bottom,band_lead_median,gravity_kept_exact,x_energy_share,raw features,50,0,0,1.0,-0.9910902977905861,1.0,-0.06579421346496658,0.32,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_exact,y_energy_share,raw features,50,0,0,1.0,-0.8566762728146015,1.0,0.05191499617199188,0.7,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_exact,z_energy_share,raw features,50,0,0,-1.0,-1.0,0.9847502401536985,-0.06824348710490329,0.68,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_exact,z_neg_share,raw features,50,0,2,-0.8546784713393979,-0.9525463250040362,0.8624526232623916,-0.28729346783662685,0.62,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_exact,dom_freq_hz,raw features,50,0,22,-0.6656452309504154,-0.8082190665643303,-0.535773664795015,-0.1685739043974113,0.46,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_kept_exact,spectral_centroid,raw features,50,0,0,0.18463016330451493,-1.0,0.885878962536023,0.5966142437045838,0.4,partly reproduced
+bottom,band_lead_median,gravity_kept_exact,spectral_entropy,raw features,50,0,0,-0.10317002881844381,-0.9698847262247839,0.9842699327569646,0.627878501343776,0.46,partly reproduced
+bottom,band_lead_median,gravity_removed_quantised,crest_factor,gravity-removed features,50,0,0,0.16545139856436086,-0.028054323660749888,0.32776580213391576,0.817577146005541,0.0,exceeds scaling
+bottom,band_lead_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,50,0,0,0.2170184010367543,-0.060714724894012875,0.4706294142992705,0.7270980962478788,0.1,exceeds scaling
+bottom,band_lead_median,gravity_removed_quantised,skew_mag,gravity-removed features,50,0,0,0.2010624807236897,-0.05367918001661273,0.54587543675417,0.7332933178077188,0.12,partly reproduced
+bottom,band_lead_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,50,0,48,-0.009888262493804312,-0.12630522222702611,0.10652869723941748,-0.17054819827354073,0.02,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,50,0,29,0.10773732492712887,-0.2817295792334191,0.2603458446805407,-0.6702022734905788,0.0,exceeds scaling
+bottom,band_lead_median,gravity_removed_quantised,x_energy_share,gravity-removed features,50,0,0,-0.10630375735219151,-0.3207069909827055,0.08433364259415532,-0.24492736399367124,0.38,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_quantised,y_energy_share,gravity-removed features,50,0,0,-0.0069725937188337,-0.1791449570583888,0.13378725631798832,-0.017288990399553263,0.44,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_quantised,z_energy_share,gravity-removed features,50,0,0,0.012962604927710435,-0.13101089986061853,0.23907042856150248,0.04720854878544683,0.5,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_quantised,z_neg_share,gravity-removed features,50,0,22,0.8893702718985271,0.6865982500095038,0.9333144816263134,-0.14961193430955355,0.0,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,50,0,40,0.010644642869055308,-0.24024209367839508,0.24530635000913598,-0.010040553320660384,0.08,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,50,0,0,-0.03616701888994349,-0.22531946182317805,0.26722051876376113,0.6362828716768921,0.06,exceeds scaling
+bottom,band_lead_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,50,0,0,0.0048113130288486424,-0.2088634470463271,0.35205213951211517,0.6248049030505222,0.12,partly reproduced
+bottom,band_lead_median,gravity_removed_exact,crest_factor,gravity-removed features,50,0,50,,,,0.817577146005541,0.0,exceeds scaling
+bottom,band_lead_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,50,0,50,,,,0.7270980962478788,0.0,exceeds scaling
+bottom,band_lead_median,gravity_removed_exact,skew_mag,gravity-removed features,50,0,50,,,,0.7332933178077188,0.0,exceeds scaling
+bottom,band_lead_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,50,0,50,,,,-0.17054819827354073,0.0,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,50,0,50,,,,-0.6702022734905788,0.0,exceeds scaling
+bottom,band_lead_median,gravity_removed_exact,x_energy_share,gravity-removed features,50,0,50,,,,-0.24492736399367124,0.0,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_exact,y_energy_share,gravity-removed features,50,0,50,,,,-0.017288990399553263,0.0,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_exact,z_energy_share,gravity-removed features,50,0,50,,,,0.04720854878544683,0.0,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_exact,z_neg_share,gravity-removed features,50,0,50,,,,-0.14961193430955355,0.0,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,50,0,50,,,,-0.010040553320660384,0.0,not read (not on the Stage 4 shortlist)
+bottom,band_lead_median,gravity_removed_exact,spectral_centroid,gravity-removed features,50,0,50,,,,0.6362828716768921,0.0,exceeds scaling
+bottom,band_lead_median,gravity_removed_exact,spectral_entropy,gravity-removed features,50,0,50,,,,0.6248049030505222,0.0,exceeds scaling
+bottom,window_median,gravity_kept_quantised,crest_factor,raw features,50,0,0,0.9944357873071201,0.9728300006732739,0.9982812704192446,0.9251050612960958,0.86,reproduced by scaling
+bottom,window_median,gravity_kept_quantised,kurtosis_mag,raw features,50,0,0,0.5950386358940203,-0.5010345094635614,0.9447239036641437,0.7404010138608684,0.46,partly reproduced
+bottom,window_median,gravity_kept_quantised,skew_mag,raw features,50,0,0,0.6943897329159652,-0.22233017423283138,0.947764923279202,0.7718573713933891,0.48,partly reproduced
+bottom,window_median,gravity_kept_quantised,peak_pos_frac,raw features,50,0,39,-0.339691275997199,-0.411772704082942,0.3220156223672297,-0.23536854843452445,0.12,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_quantised,frac_above_half_peak,raw features,50,0,5,-0.7872627582387683,-0.8914289630038073,-0.3397293713570117,-0.7754701378497194,0.46,partly reproduced
+bottom,window_median,gravity_kept_quantised,x_energy_share,raw features,50,0,0,0.7232894649222652,-0.6808304016927818,0.9447155577043924,-0.06579421346496658,0.34,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_quantised,y_energy_share,raw features,50,0,0,0.9544361775918081,-0.43173835907522407,0.9885878957172154,0.05191499617199188,0.74,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_quantised,z_energy_share,raw features,50,0,0,-0.9340911763940853,-0.9896917039152269,0.9489371565704784,-0.06824348710490329,0.68,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_quantised,z_neg_share,raw features,50,0,3,-0.88132013157578,-0.9643592174356848,0.905201214882184,-0.28729346783662685,0.56,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_quantised,dom_freq_hz,raw features,50,0,19,-0.6624731541321786,-0.7480714387874647,-0.37187870487992813,-0.1685739043974113,0.48,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_quantised,spectral_centroid,raw features,50,0,0,-0.06041150721850265,-0.8980540916538339,0.688639467243324,0.5966142437045838,0.34,partly reproduced
+bottom,window_median,gravity_kept_quantised,spectral_entropy,raw features,50,0,0,0.004422628505186706,-0.897751506145959,0.8710773738831181,0.627878501343776,0.4,partly reproduced
+bottom,window_median,gravity_kept_exact,crest_factor,raw features,50,0,0,1.0,0.9963736791546591,1.0,0.9251050612960958,0.96,reproduced by scaling
+bottom,window_median,gravity_kept_exact,kurtosis_mag,raw features,50,0,0,0.5815081652257446,-0.8432516810758887,0.9999039385206533,0.7404010138608684,0.48,partly reproduced
+bottom,window_median,gravity_kept_exact,skew_mag,raw features,50,0,0,0.6685878962536023,-0.5506243996157543,0.9999759846301634,0.7718573713933891,0.48,partly reproduced
+bottom,window_median,gravity_kept_exact,peak_pos_frac,raw features,50,0,42,-0.339519918732522,-0.5137908113598532,-0.04243998984156527,-0.23536854843452445,0.12,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_exact,frac_above_half_peak,raw features,50,0,8,-0.8125567064359087,-0.9234562201595384,-0.339519918732522,-0.7754701378497194,0.48,partly reproduced
+bottom,window_median,gravity_kept_exact,x_energy_share,raw features,50,0,0,1.0,-0.990153698366955,1.0,-0.06579421346496658,0.32,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_exact,y_energy_share,raw features,50,0,0,1.0,-0.4303073967339098,1.0,0.05191499617199188,0.74,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_exact,z_energy_share,raw features,50,0,0,-1.0,-1.0,0.9922430355427475,-0.06824348710490329,0.68,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_exact,z_neg_share,raw features,50,0,2,-0.8546784713393979,-0.9575804170833845,0.8807908419168601,-0.28729346783662685,0.62,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_exact,dom_freq_hz,raw features,50,0,20,-0.6671032099615525,-0.803735593266897,-0.6011915801491793,-0.1685739043974113,0.52,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_kept_exact,spectral_centroid,raw features,50,0,0,0.08294908741594621,-1.0,0.7549711815561961,0.5966142437045838,0.36,partly reproduced
+bottom,window_median,gravity_kept_exact,spectral_entropy,raw features,50,0,0,-0.2036983669548511,-0.9822766570605188,0.9912824207492796,0.627878501343776,0.42,partly reproduced
+bottom,window_median,gravity_removed_quantised,crest_factor,gravity-removed features,50,0,0,0.1884651468451404,-0.03945670058875669,0.33591560373419993,0.8254052166586722,0.0,exceeds scaling
+bottom,window_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,50,0,0,0.20542762598060849,-0.025078213863619324,0.4223116763460708,0.7452995611407419,0.08,exceeds scaling
+bottom,window_median,gravity_removed_quantised,skew_mag,gravity-removed features,50,0,0,0.1885411468522857,-0.05010850234871435,0.5127127971352033,0.750054033500619,0.12,partly reproduced
+bottom,window_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,50,0,48,-0.009888262493804312,-0.12630522222702611,0.10652869723941748,-0.17054819827354073,0.02,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,50,0,29,0.10773732492712887,-0.2817295792334191,0.2603458446805407,-0.6677788537919614,0.0,exceeds scaling
+bottom,window_median,gravity_removed_quantised,x_energy_share,gravity-removed features,50,0,0,-0.13351169942718621,-0.3110278012678764,0.026650935006593393,-0.2533317343267874,0.36,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_quantised,y_energy_share,gravity-removed features,50,0,0,0.0009380917909930374,-0.1408436018938292,0.14917991915053408,-0.014119342159635164,0.48,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_quantised,z_energy_share,gravity-removed features,50,0,0,0.07473936607558303,-0.11805891991288107,0.19231471566160216,0.03318525657247585,0.54,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_quantised,z_neg_share,gravity-removed features,50,0,22,0.8893702718985271,0.6934586058954746,0.9351324864891092,-0.13170884296608568,0.0,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,50,0,41,0.18404965702493398,-0.00426825053384353,0.27242796760341215,0.09479362487675952,0.1,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,50,0,0,-0.03616701888994349,-0.22531946182317805,0.1688554725328951,0.640893269116773,0.06,exceeds scaling
+bottom,window_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,50,0,0,0.018510549629657203,-0.2073874112610624,0.29985685191441824,0.6503061638898631,0.08,exceeds scaling
+bottom,window_median,gravity_removed_exact,crest_factor,gravity-removed features,50,0,50,,,,0.8254052166586722,0.0,exceeds scaling
+bottom,window_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,50,0,50,,,,0.7452995611407419,0.0,exceeds scaling
+bottom,window_median,gravity_removed_exact,skew_mag,gravity-removed features,50,0,50,,,,0.750054033500619,0.0,exceeds scaling
+bottom,window_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,50,0,50,,,,-0.17054819827354073,0.0,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,50,0,50,,,,-0.6677788537919614,0.0,exceeds scaling
+bottom,window_median,gravity_removed_exact,x_energy_share,gravity-removed features,50,0,50,,,,-0.2533317343267874,0.0,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_exact,y_energy_share,gravity-removed features,50,0,50,,,,-0.014119342159635164,0.0,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_exact,z_energy_share,gravity-removed features,50,0,50,,,,0.03318525657247585,0.0,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_exact,z_neg_share,gravity-removed features,50,0,50,,,,-0.13170884296608568,0.0,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,50,0,50,,,,0.09479362487675952,0.0,not read (not on the Stage 4 shortlist)
+bottom,window_median,gravity_removed_exact,spectral_centroid,gravity-removed features,50,0,50,,,,0.640893269116773,0.0,exceeds scaling
+bottom,window_median,gravity_removed_exact,spectral_entropy,gravity-removed features,50,0,50,,,,0.6503061638898631,0.0,exceeds scaling
+bottom,first3_median,gravity_kept_quantised,crest_factor,raw features,50,1,0,0.989112443537166,0.915142632932821,0.9971399184550458,0.9251050612960958,0.7346938775510204,reproduced by scaling
+bottom,first3_median,gravity_kept_quantised,kurtosis_mag,raw features,50,1,0,0.06754159572932307,-0.5102232471924207,0.8555561056454061,0.7404010138608684,0.32653061224489793,partly reproduced
+bottom,first3_median,gravity_kept_quantised,skew_mag,raw features,50,1,0,0.3178814387181708,-0.393087219504804,0.8803673769607003,0.7718573713933891,0.32653061224489793,partly reproduced
+bottom,first3_median,gravity_kept_quantised,peak_pos_frac,raw features,50,1,36,-0.24269883879978227,-0.7777536708518218,0.24268716974485333,-0.23536854843452445,0.16326530612244897,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_quantised,frac_above_half_peak,raw features,50,1,5,-0.4756957982903798,-0.7901543405999744,-0.3153860214156617,-0.7754701378497194,0.24489795918367346,partly reproduced
+bottom,first3_median,gravity_kept_quantised,x_energy_share,raw features,50,1,0,-0.05370063568713705,-0.9002548749585283,0.8210638318439898,-0.06579421346496658,0.4897959183673469,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_quantised,y_energy_share,raw features,50,1,0,0.8484280985072853,-0.3742217978412487,0.9838241417367952,0.05191499617199188,0.6938775510204082,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_quantised,z_energy_share,raw features,50,1,0,-0.7652600432451809,-0.9849312087048462,0.7167544521178931,-0.06824348710490329,0.6122448979591837,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_quantised,z_neg_share,raw features,50,1,5,-0.7399390720687621,-0.9332370046151824,0.892356574107559,-0.28729346783662685,0.5102040816326531,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_quantised,dom_freq_hz,raw features,50,1,22,-0.5455550957420635,-0.6796014699401878,0.024968776093022865,-0.1685739043974113,0.3877551020408163,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_quantised,spectral_centroid,raw features,50,1,0,-0.520430730220008,-0.9061110776003626,0.015430097185288962,0.5966142437045838,0.14285714285714285,partly reproduced
+bottom,first3_median,gravity_kept_quantised,spectral_entropy,raw features,50,1,0,-0.5070172212155141,-0.8399596648876512,0.6476300834659271,0.627878501343776,0.2653061224489796,partly reproduced
+bottom,first3_median,gravity_kept_exact,crest_factor,raw features,50,1,1,1.0,0.9748799231508167,1.0,0.9251050612960958,0.7346938775510204,reproduced by scaling
+bottom,first3_median,gravity_kept_exact,kurtosis_mag,raw features,50,1,1,0.2738712776176754,-0.9127521613832853,0.9950048030739674,0.7404010138608684,0.3877551020408163,partly reproduced
+bottom,first3_median,gravity_kept_exact,skew_mag,raw features,50,1,1,0.4031700288184438,-0.7677713736791547,0.9484149855907782,0.7718573713933891,0.3469387755102041,partly reproduced
+bottom,first3_median,gravity_kept_exact,peak_pos_frac,raw features,50,1,41,-0.5801351303742389,-0.8277627057197932,-0.0970435799681581,-0.23536854843452445,0.12244897959183673,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_exact,frac_above_half_peak,raw features,50,1,10,-0.6602693303264237,-0.8515872787114223,-0.339519918732522,-0.7754701378497194,0.32653061224489793,partly reproduced
+bottom,first3_median,gravity_kept_exact,x_energy_share,raw features,50,1,1,0.4294908741594621,-0.9282660902977906,1.0,-0.06579421346496658,0.42857142857142855,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_exact,y_energy_share,raw features,50,1,1,0.9996157540826129,-0.2879202689721422,1.0,0.05191499617199188,0.6938775510204082,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_exact,z_energy_share,raw features,50,1,1,-0.9686839577329491,-1.0,0.8975264169068204,-0.06824348710490329,0.6326530612244898,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_exact,z_neg_share,raw features,50,1,6,-0.8408689069837155,-0.927599361840191,0.8556322460256269,-0.28729346783662685,0.5714285714285714,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_exact,dom_freq_hz,raw features,50,1,27,-0.6181875930451969,-0.7753824151566663,-0.339519918732522,-0.1685739043974113,0.3469387755102041,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_kept_exact,spectral_centroid,raw features,50,1,1,-0.7707012487992316,-0.9999279538904899,0.30672430355427477,0.5966142437045838,0.22448979591836735,partly reproduced
+bottom,first3_median,gravity_kept_exact,spectral_entropy,raw features,50,1,1,-0.8345341018251682,-0.9690441882804997,0.8455091258405381,0.627878501343776,0.30612244897959184,partly reproduced
+bottom,first3_median,gravity_removed_quantised,crest_factor,gravity-removed features,50,0,0,0.2019663685121758,-0.04657364003212419,0.34844426512448085,0.8105654998990555,0.0,exceeds scaling
+bottom,first3_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,50,0,0,0.19481706353949896,-0.04653981609946789,0.43232153363032416,0.7371353156742863,0.08,exceeds scaling
+bottom,first3_median,gravity_removed_quantised,skew_mag,gravity-removed features,50,0,0,0.14969820111733154,-0.043879948197500004,0.5662965632150716,0.7586024787537315,0.08,exceeds scaling
+bottom,first3_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,50,0,46,0.31135101121182107,0.16895297396020315,0.37092954439908354,-0.34321011337045193,0.0,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,50,0,27,-0.10711798224923806,-0.3241826021034896,0.2129626965366337,-0.6751642400726314,0.0,exceeds scaling
+bottom,first3_median,gravity_removed_quantised,x_energy_share,gravity-removed features,50,0,0,-0.10379047360349411,-0.3719751100541388,0.1068087456250371,-0.2164965797810725,0.4,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_quantised,y_energy_share,gravity-removed features,50,0,0,-0.07961843539188238,-0.22389363497098103,0.11626770525971875,-0.027278184852628482,0.56,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_quantised,z_energy_share,gravity-removed features,50,0,0,0.09662010360162535,-0.08395762079836448,0.27498837710605917,0.11405931166371944,0.48,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_quantised,z_neg_share,gravity-removed features,50,0,19,0.7785738466434553,0.37571440947088675,0.92475365026374,-0.08578298913301827,0.0,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,50,0,38,-0.21624373546456022,-0.2915999010222576,0.18618841719358797,-0.13395501404551988,0.14,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,50,0,0,-0.13906366973506054,-0.2959016147446353,0.1789122755671017,0.6913675160888021,0.06,exceeds scaling
+bottom,first3_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,50,0,0,0.015695640173540876,-0.2276154007918851,0.2324632846100252,0.6767679241958461,0.1,exceeds scaling
+bottom,first3_median,gravity_removed_exact,crest_factor,gravity-removed features,50,0,50,,,,0.8105654998990555,0.0,exceeds scaling
+bottom,first3_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,50,0,50,,,,0.7371353156742863,0.0,exceeds scaling
+bottom,first3_median,gravity_removed_exact,skew_mag,gravity-removed features,50,0,50,,,,0.7586024787537315,0.0,exceeds scaling
+bottom,first3_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,50,0,50,,,,-0.34321011337045193,0.0,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,50,0,50,,,,-0.6751642400726314,0.0,exceeds scaling
+bottom,first3_median,gravity_removed_exact,x_energy_share,gravity-removed features,50,0,50,,,,-0.2164965797810725,0.0,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_exact,y_energy_share,gravity-removed features,50,0,50,,,,-0.027278184852628482,0.0,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_exact,z_energy_share,gravity-removed features,50,0,50,,,,0.11405931166371944,0.0,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_exact,z_neg_share,gravity-removed features,50,0,50,,,,-0.08578298913301827,0.0,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,50,0,50,,,,-0.13395501404551988,0.0,not read (not on the Stage 4 shortlist)
+bottom,first3_median,gravity_removed_exact,spectral_centroid,gravity-removed features,50,0,50,,,,0.6913675160888021,0.0,exceeds scaling
+bottom,first3_median,gravity_removed_exact,spectral_entropy,gravity-removed features,50,0,50,,,,0.6767679241958461,0.0,exceeds scaling
+bottom,first5_median,gravity_kept_quantised,crest_factor,raw features,50,1,0,0.9869518273808278,0.9115902041542808,0.9974041003699173,0.9251050612960958,0.7346938775510204,reproduced by scaling
+bottom,first5_median,gravity_kept_quantised,kurtosis_mag,raw features,50,1,0,0.2583886272273843,-0.6137729044497275,0.8176551479487385,0.7404010138608684,0.32653061224489793,partly reproduced
+bottom,first5_median,gravity_kept_quantised,skew_mag,raw features,50,1,0,0.3817421560581691,-0.38094782507849645,0.8716260369541375,0.7718573713933891,0.32653061224489793,partly reproduced
+bottom,first5_median,gravity_kept_quantised,peak_pos_frac,raw features,50,1,38,-0.2427221819602479,-0.7861712150191069,0.3220453314242263,-0.23536854843452445,0.12244897959183673,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_quantised,frac_above_half_peak,raw features,50,1,7,-0.5004790684324928,-0.8189709687310847,-0.24266237894554635,-0.7754701378497194,0.2857142857142857,partly reproduced
+bottom,first5_median,gravity_kept_quantised,x_energy_share,raw features,50,1,0,-0.4072596384473498,-0.9289268334155796,0.9307594550147644,-0.06579421346496658,0.5714285714285714,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_quantised,y_energy_share,raw features,50,1,0,0.7179179290260814,-0.6932192968719488,0.9838011932149835,0.05191499617199188,0.7142857142857143,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_quantised,z_energy_share,raw features,50,1,0,-0.28461560574773076,-0.9737943152661589,0.8573490568731384,-0.06824348710490329,0.5510204081632653,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_quantised,z_neg_share,raw features,50,1,5,-0.3757053763497625,-0.8897892840541817,0.8835920356924123,-0.28729346783662685,0.4897959183673469,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_quantised,dom_freq_hz,raw features,50,1,22,-0.42659361451456906,-0.6549625609713559,0.05452699378025147,-0.1685739043974113,0.3673469387755102,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_quantised,spectral_centroid,raw features,50,1,0,-0.5294853085172665,-0.8628902463223302,0.2187718283055595,0.5966142437045838,0.20408163265306123,partly reproduced
+bottom,first5_median,gravity_kept_quantised,spectral_entropy,raw features,50,1,0,-0.36923595432198464,-0.8014423530772424,0.4512485343483831,0.627878501343776,0.20408163265306123,partly reproduced
+bottom,first5_median,gravity_kept_exact,crest_factor,raw features,50,1,1,1.0,0.9913064361191164,1.0,0.9251050612960958,0.7755102040816326,reproduced by scaling
+bottom,first5_median,gravity_kept_exact,kurtosis_mag,raw features,50,1,1,0.4290585975024016,-0.9742315081652259,1.0,0.7404010138608684,0.42857142857142855,partly reproduced
+bottom,first5_median,gravity_kept_exact,skew_mag,raw features,50,1,1,0.6929394812680116,-0.7594140249759848,1.0,0.7718573713933891,0.40816326530612246,partly reproduced
+bottom,first5_median,gravity_kept_exact,peak_pos_frac,raw features,50,1,42,-0.7779378637685186,-0.8347750694236304,-0.04847758626540194,-0.23536854843452445,0.10204081632653061,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_exact,frac_above_half_peak,raw features,50,1,12,-0.6945997264750485,-0.8600426681102636,-0.339519918732522,-0.7754701378497194,0.32653061224489793,partly reproduced
+bottom,first5_median,gravity_kept_exact,x_energy_share,raw features,50,1,1,-0.1144092219020173,-0.9922430355427475,1.0,-0.06579421346496658,0.5102040816326531,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_exact,y_energy_share,raw features,50,1,1,0.9999519692603267,-0.5994716618635928,1.0,0.05191499617199188,0.7142857142857143,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_exact,z_energy_share,raw features,50,1,1,-0.7012487992315082,-1.0,0.8946445725264169,-0.06824348710490329,0.5918367346938775,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_exact,z_neg_share,raw features,50,1,6,-0.8316505584058909,-0.912836760013833,0.8409082010210244,-0.28729346783662685,0.5714285714285714,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_exact,dom_freq_hz,raw features,50,1,27,-0.6011915801491793,-0.7753824151566663,-0.10336481858877666,-0.1685739043974113,0.32653061224489793,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_kept_exact,spectral_centroid,raw features,50,1,1,-0.7822286263208454,-1.0,0.7815321805955813,0.5966142437045838,0.2857142857142857,partly reproduced
+bottom,first5_median,gravity_kept_exact,spectral_entropy,raw features,50,1,1,-0.7610951008645533,-0.9769932756964458,0.893780019212296,0.627878501343776,0.32653061224489793,partly reproduced
+bottom,first5_median,gravity_removed_quantised,crest_factor,gravity-removed features,50,0,0,0.20430604293599436,-0.02016266767553487,0.36634804829916706,0.8199783946721456,0.0,exceeds scaling
+bottom,first5_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,50,0,0,0.18652180264141732,-0.061680045514395945,0.4706587024754967,0.7397766892075512,0.1,exceeds scaling
+bottom,first5_median,gravity_removed_quantised,skew_mag,gravity-removed features,50,0,0,0.1784621860129192,-0.052842377074224386,0.6245851201979633,0.7595149532470413,0.12,partly reproduced
+bottom,first5_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,50,0,47,0.23771151348595573,0.21051560329592844,0.2886891469940944,-0.34321011337045193,0.0,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,50,0,25,-0.11287609812809149,-0.23305320918806077,0.16280787951196699,-0.701480961201917,0.0,exceeds scaling
+bottom,first5_median,gravity_removed_quantised,x_energy_share,gravity-removed features,50,0,0,-0.16017703291640445,-0.3918834094867035,0.06493354101336857,-0.1648217084757411,0.48,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_quantised,y_energy_share,gravity-removed features,50,0,0,-0.019421085744252994,-0.19011334485306094,0.15377679312436812,-0.024924961159355954,0.5,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_quantised,z_energy_share,gravity-removed features,50,0,0,0.09014303021578916,-0.08045311324787416,0.29342522582525693,0.07952935583794501,0.52,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_quantised,z_neg_share,gravity-removed features,50,0,20,0.8683693271247026,0.4117380315297496,0.9264189400234427,-0.10743233449809525,0.0,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,50,0,38,-0.2099230302360206,-0.3561202522585022,0.09611500092953654,-0.12690794749198406,0.14,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,50,0,0,-0.052399572134269164,-0.2124070195468054,0.10854929061672093,0.666874779689435,0.04,exceeds scaling
+bottom,first5_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,50,0,0,-0.006416199110973858,-0.24493991798841544,0.2632748684752662,0.6676431792627485,0.08,exceeds scaling
+bottom,first5_median,gravity_removed_exact,crest_factor,gravity-removed features,50,0,50,,,,0.8199783946721456,0.0,exceeds scaling
+bottom,first5_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,50,0,50,,,,0.7397766892075512,0.0,exceeds scaling
+bottom,first5_median,gravity_removed_exact,skew_mag,gravity-removed features,50,0,50,,,,0.7595149532470413,0.0,exceeds scaling
+bottom,first5_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,50,0,50,,,,-0.34321011337045193,0.0,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,50,0,50,,,,-0.701480961201917,0.0,exceeds scaling
+bottom,first5_median,gravity_removed_exact,x_energy_share,gravity-removed features,50,0,50,,,,-0.1648217084757411,0.0,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_exact,y_energy_share,gravity-removed features,50,0,50,,,,-0.024924961159355954,0.0,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_exact,z_energy_share,gravity-removed features,50,0,50,,,,0.07952935583794501,0.0,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_exact,z_neg_share,gravity-removed features,50,0,50,,,,-0.10743233449809525,0.0,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,50,0,50,,,,-0.12690794749198406,0.0,not read (not on the Stage 4 shortlist)
+bottom,first5_median,gravity_removed_exact,spectral_centroid,gravity-removed features,50,0,50,,,,0.666874779689435,0.0,exceeds scaling
+bottom,first5_median,gravity_removed_exact,spectral_entropy,gravity-removed features,50,0,50,,,,0.6676431792627485,0.0,exceeds scaling
+bottom,first8_median,gravity_kept_quantised,crest_factor,raw features,50,1,0,0.9889935881080322,0.945137383010372,0.9976208240101699,0.9251050612960958,0.7551020408163265,reproduced by scaling
+bottom,first8_median,gravity_kept_quantised,kurtosis_mag,raw features,50,1,0,0.25477283170298587,-0.5133849333599658,0.7292523366694306,0.7404010138608684,0.24489795918367346,partly reproduced
+bottom,first8_median,gravity_kept_quantised,skew_mag,raw features,50,1,0,0.34772995742250645,-0.4978971942411618,0.8430440004262147,0.7718573713933891,0.30612244897959184,partly reproduced
+bottom,first8_median,gravity_kept_quantised,peak_pos_frac,raw features,50,1,39,-0.07818954764879733,-0.718921554276774,0.31294128159067347,-0.23536854843452445,0.10204081632653061,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_quantised,frac_above_half_peak,raw features,50,1,9,-0.6163817152127031,-0.8272972955425412,-0.3397137236925424,-0.7754701378497194,0.2653061224489796,partly reproduced
+bottom,first8_median,gravity_kept_quantised,x_energy_share,raw features,50,1,0,-0.38719294534141147,-0.9306541170696295,0.767056130630963,-0.06579421346496658,0.5510204081632653,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_quantised,y_energy_share,raw features,50,1,0,0.6234440512587042,-0.38737594273191145,0.976898530839032,0.05191499617199188,0.673469387755102,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_quantised,z_energy_share,raw features,50,1,0,-0.07949248078799695,-0.9822081180811365,0.8680561288231217,-0.06824348710490329,0.5102040816326531,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_quantised,z_neg_share,raw features,50,1,9,-0.3398179530592246,-0.8734723057812227,0.9054588461765118,-0.28729346783662685,0.46938775510204084,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_quantised,dom_freq_hz,raw features,50,1,23,-0.33967086337907254,-0.7560406811000315,-0.10695719628416538,-0.1685739043974113,0.3469387755102041,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_quantised,spectral_centroid,raw features,50,1,0,-0.5254482053208018,-0.8784522007233639,0.3339662209039155,0.5966142437045838,0.14285714285714285,partly reproduced
+bottom,first8_median,gravity_kept_quantised,spectral_entropy,raw features,50,1,0,-0.5333910336460264,-0.8609281714269486,0.37070687030719984,0.627878501343776,0.22448979591836735,partly reproduced
+bottom,first8_median,gravity_kept_exact,crest_factor,raw features,50,1,1,1.0,0.9999759846301634,1.0,0.9251050612960958,0.8163265306122449,reproduced by scaling
+bottom,first8_median,gravity_kept_exact,kurtosis_mag,raw features,50,1,1,0.36186359269932755,-0.9573487031700288,1.0,0.7404010138608684,0.4489795918367347,partly reproduced
+bottom,first8_median,gravity_kept_exact,skew_mag,raw features,50,1,1,0.75268972142171,-0.8747358309317964,1.0,0.7718573713933891,0.46938775510204084,partly reproduced
+bottom,first8_median,gravity_kept_exact,peak_pos_frac,raw features,50,1,42,-0.339519918732522,-0.8262004502109234,-0.04847758626540194,-0.23536854843452445,0.10204081632653061,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_exact,frac_above_half_peak,raw features,50,1,12,-0.7041196015886529,-0.8540180220232134,-0.339519918732522,-0.7754701378497194,0.3469387755102041,partly reproduced
+bottom,first8_median,gravity_kept_exact,x_energy_share,raw features,50,1,1,0.46906820365033625,-0.9946205571565804,1.0,-0.06579421346496658,0.4489795918367347,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_exact,y_energy_share,raw features,50,1,1,0.9938040345821327,-0.7890009606147935,1.0,0.05191499617199188,0.673469387755102,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_exact,z_energy_share,raw features,50,1,1,-0.7209894332372719,-1.0,0.9864073006724304,-0.06824348710490329,0.5918367346938775,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_exact,z_neg_share,raw features,50,1,2,-0.7939795074265182,-0.8768264259435478,0.856190971335004,-0.28729346783662685,0.6326530612244898,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_exact,dom_freq_hz,raw features,50,1,28,-0.6768724609336741,-0.8082190665643303,-0.24256474620171814,-0.1685739043974113,0.32653061224489793,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_kept_exact,spectral_centroid,raw features,50,1,1,-0.8004803073967339,-1.0,0.7841978866474544,0.5966142437045838,0.2857142857142857,partly reproduced
+bottom,first8_median,gravity_kept_exact,spectral_entropy,raw features,50,1,1,-0.6483669548511048,-0.9902497598463018,0.9785302593659942,0.627878501343776,0.3673469387755102,partly reproduced
+bottom,first8_median,gravity_removed_quantised,crest_factor,gravity-removed features,50,0,0,0.24706585977054962,-0.02722107356347729,0.3667184248983456,0.8211790190054479,0.0,exceeds scaling
+bottom,first8_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,50,0,0,0.21688979249861243,-0.02272008413647055,0.46275238100359023,0.7549045558071604,0.02,exceeds scaling
+bottom,first8_median,gravity_removed_quantised,skew_mag,gravity-removed features,50,0,0,0.24415861766959196,-0.047741592836300896,0.5503488996174949,0.7590347035137204,0.06,exceeds scaling
+bottom,first8_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,50,0,46,0.31493080273540675,0.09836135547903646,0.33967290437597464,-0.34944358348777893,0.02,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,50,0,25,-0.22245879138483013,-0.3220249570266222,0.23267385649820796,-0.6940748721811884,0.0,exceeds scaling
+bottom,first8_median,gravity_removed_quantised,x_energy_share,gravity-removed features,50,0,0,-0.18428012734024996,-0.35609172632656033,0.12460820687338794,-0.11511586107702548,0.56,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_quantised,y_energy_share,gravity-removed features,50,0,0,0.04553025948619731,-0.2750021211809633,0.15913252816123385,0.023388162012729,0.54,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_quantised,z_energy_share,gravity-removed features,50,0,0,0.13176301309455957,-0.10631917843199322,0.3376112834023882,0.009124744933097555,0.58,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_quantised,z_neg_share,gravity-removed features,50,0,14,0.8485565752974573,0.666053241983723,0.92672666567138,-0.15817074978442477,0.0,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,50,0,36,-0.23731148535602714,-0.4305032671990665,0.051254433853146326,-0.0689347244955313,0.18,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,50,0,0,-0.04846397308127525,-0.29507639100471544,0.18545675307581774,0.6604394332629346,0.04,exceeds scaling
+bottom,first8_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,50,0,0,0.04939066889879414,-0.16873439778644805,0.31338431515133713,0.6680273790494052,0.06,exceeds scaling
+bottom,first8_median,gravity_removed_exact,crest_factor,gravity-removed features,50,0,50,,,,0.8211790190054479,0.0,exceeds scaling
+bottom,first8_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,50,0,50,,,,0.7549045558071604,0.0,exceeds scaling
+bottom,first8_median,gravity_removed_exact,skew_mag,gravity-removed features,50,0,50,,,,0.7590347035137204,0.0,exceeds scaling
+bottom,first8_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,50,0,50,,,,-0.34944358348777893,0.0,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,50,0,50,,,,-0.6940748721811884,0.0,exceeds scaling
+bottom,first8_median,gravity_removed_exact,x_energy_share,gravity-removed features,50,0,50,,,,-0.11511586107702548,0.0,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_exact,y_energy_share,gravity-removed features,50,0,50,,,,0.023388162012729,0.0,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_exact,z_energy_share,gravity-removed features,50,0,50,,,,0.009124744933097555,0.0,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_exact,z_neg_share,gravity-removed features,50,0,50,,,,-0.15817074978442477,0.0,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,50,0,50,,,,-0.0689347244955313,0.0,not read (not on the Stage 4 shortlist)
+bottom,first8_median,gravity_removed_exact,spectral_centroid,gravity-removed features,50,0,50,,,,0.6604394332629346,0.0,exceeds scaling
+bottom,first8_median,gravity_removed_exact,spectral_entropy,gravity-removed features,50,0,50,,,,0.6680273790494052,0.0,exceeds scaling
+bottom,before_peak_median,gravity_kept_quantised,crest_factor,raw features,50,1,0,0.9911525884150372,0.9640506946290475,0.9974998011012601,0.9251050612960958,0.8163265306122449,reproduced by scaling
+bottom,before_peak_median,gravity_kept_quantised,kurtosis_mag,raw features,50,1,0,0.625805269608594,-0.3671173482012839,0.9099434699320326,0.7404010138608684,0.42857142857142855,partly reproduced
+bottom,before_peak_median,gravity_kept_quantised,skew_mag,raw features,50,1,0,0.7122122370891876,-0.273939689085102,0.9366109199589594,0.7718573713933891,0.4897959183673469,partly reproduced
+bottom,before_peak_median,gravity_kept_quantised,peak_pos_frac,raw features,50,1,41,-0.024724980118896428,-0.5141985688022573,0.35766232350630794,-0.23536854843452445,0.08163265306122448,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_quantised,frac_above_half_peak,raw features,50,1,7,-0.6316761135380478,-0.823018497930892,-0.33968651037322445,-0.7754701378497194,0.30612244897959184,partly reproduced
+bottom,before_peak_median,gravity_kept_quantised,x_energy_share,raw features,50,1,0,0.2753149455849713,-0.8726391376628753,0.845440202206171,-0.06579421346496658,0.46938775510204084,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_quantised,y_energy_share,raw features,50,1,0,0.7953758975217953,-0.30375855364731824,0.9838241417367952,0.05191499617199188,0.7346938775510204,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_quantised,z_energy_share,raw features,50,1,0,-0.5056593009909095,-0.9565259255327117,0.8701533903827959,-0.06824348710490329,0.5714285714285714,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_quantised,z_neg_share,raw features,50,1,4,-0.7114092395469167,-0.8981794519719167,0.8824801822098203,-0.28729346783662685,0.5306122448979592,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_quantised,dom_freq_hz,raw features,50,1,26,-0.4688030197292894,-0.7507774648956598,-0.06473942241545796,-0.1685739043974113,0.32653061224489793,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_quantised,spectral_centroid,raw features,50,1,0,-0.22317287183388387,-0.8201086182394154,0.636925274913762,0.5966142437045838,0.2857142857142857,partly reproduced
+bottom,before_peak_median,gravity_kept_quantised,spectral_entropy,raw features,50,1,0,-0.02260159068310138,-0.7810764738263924,0.8252343196266567,0.627878501343776,0.40816326530612246,partly reproduced
+bottom,before_peak_median,gravity_kept_exact,crest_factor,raw features,50,1,1,1.0,1.0,1.0,0.9251050612960958,0.8979591836734694,reproduced by scaling
+bottom,before_peak_median,gravity_kept_exact,kurtosis_mag,raw features,50,1,1,0.900720461095101,-0.9451008645533142,1.0,0.7404010138608684,0.5306122448979592,reproduced by scaling
+bottom,before_peak_median,gravity_kept_exact,skew_mag,raw features,50,1,1,0.9489433237271854,-0.7791306436119116,1.0,0.7718573713933891,0.5714285714285714,reproduced by scaling
+bottom,before_peak_median,gravity_kept_exact,peak_pos_frac,raw features,50,1,43,-0.339519918732522,-0.7004427361950974,0.2237232461727337,-0.23536854843452445,0.08163265306122448,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_exact,frac_above_half_peak,raw features,50,1,13,-0.7526996200751307,-0.8847352911376647,-0.339519918732522,-0.7754701378497194,0.3673469387755102,partly reproduced
+bottom,before_peak_median,gravity_kept_exact,x_energy_share,raw features,50,1,1,0.9510566762728148,-0.9670268972142173,1.0,-0.06579421346496658,0.3877551020408163,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_exact,y_energy_share,raw features,50,1,1,1.0,-0.08960134486071088,1.0,0.05191499617199188,0.7346938775510204,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_exact,z_energy_share,raw features,50,1,1,-0.9814601344860712,-1.0,0.962632084534102,-0.06824348710490329,0.6122448979591837,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_exact,z_neg_share,raw features,50,1,4,-0.8379793637226254,-0.9148418654657415,0.8460792776638718,-0.28729346783662685,0.5714285714285714,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_exact,dom_freq_hz,raw features,50,1,32,-0.724349683124988,-0.8082190665643303,0.058583910560062936,-0.1685739043974113,0.24489795918367346,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_kept_exact,spectral_centroid,raw features,50,1,1,-0.3050432276657061,-0.9957973102785784,0.9933717579250722,0.5966142437045838,0.3877551020408163,partly reproduced
+bottom,before_peak_median,gravity_kept_exact,spectral_entropy,raw features,50,1,1,0.3335734870317003,-0.9836455331412105,1.0,0.627878501343776,0.46938775510204084,partly reproduced
+bottom,before_peak_median,gravity_removed_quantised,crest_factor,gravity-removed features,50,0,0,0.23220843575343458,-0.02289508682949154,0.332278691972562,0.8202185195388061,0.0,exceeds scaling
+bottom,before_peak_median,gravity_removed_quantised,kurtosis_mag,gravity-removed features,50,0,0,0.2524533792640692,-0.03565763218881433,0.4541254231877825,0.7399207641275476,0.04,exceeds scaling
+bottom,before_peak_median,gravity_removed_quantised,skew_mag,gravity-removed features,50,0,0,0.2111247730365501,-0.091206333793216,0.54587543675417,0.7553848055404814,0.08,exceeds scaling
+bottom,before_peak_median,gravity_removed_quantised,peak_pos_frac,gravity-removed features,50,0,45,0.24266383668357977,-0.21297549336045865,0.30162968483463654,-0.3617652289473112,0.0,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_quantised,frac_above_half_peak,gravity-removed features,50,0,27,-0.18753338378019868,-0.3202657361180199,0.13770452564358346,-0.6835299059400852,0.0,exceeds scaling
+bottom,before_peak_median,gravity_removed_quantised,x_energy_share,gravity-removed features,50,0,0,-0.11808128547959752,-0.3687125497807181,0.04089886829701558,-0.17394645340883866,0.44,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_quantised,y_energy_share,gravity-removed features,50,0,0,-0.05212717712917498,-0.23900267351130328,0.1399071113129836,0.018345539812859295,0.38,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_quantised,z_energy_share,gravity-removed features,50,0,0,0.09643409883932809,-0.10823596022264775,0.3385712701225072,-0.006099171613175735,0.38,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_quantised,z_neg_share,gravity-removed features,50,0,14,0.8414494605365943,0.44995314343426707,0.901037612100627,-0.23820096316566206,0.0,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_quantised,dom_freq_hz,gravity-removed features,50,0,37,-0.03961858558099262,-0.2477625553879329,0.4042840281278569,-0.11635346215487145,0.1,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_quantised,spectral_centroid,gravity-removed features,50,0,0,-0.03242818673954738,-0.2675162361089164,0.21200703901270537,0.6370032462768734,0.06,exceeds scaling
+bottom,before_peak_median,gravity_removed_quantised,spectral_entropy,gravity-removed features,50,0,0,0.1014253250040287,-0.1394907917258718,0.27781775965136685,0.6444471171433479,0.1,exceeds scaling
+bottom,before_peak_median,gravity_removed_exact,crest_factor,gravity-removed features,50,0,50,,,,0.8202185195388061,0.0,exceeds scaling
+bottom,before_peak_median,gravity_removed_exact,kurtosis_mag,gravity-removed features,50,0,50,,,,0.7399207641275476,0.0,exceeds scaling
+bottom,before_peak_median,gravity_removed_exact,skew_mag,gravity-removed features,50,0,50,,,,0.7553848055404814,0.0,exceeds scaling
+bottom,before_peak_median,gravity_removed_exact,peak_pos_frac,gravity-removed features,50,0,50,,,,-0.3617652289473112,0.0,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_exact,frac_above_half_peak,gravity-removed features,50,0,50,,,,-0.6835299059400852,0.0,exceeds scaling
+bottom,before_peak_median,gravity_removed_exact,x_energy_share,gravity-removed features,50,0,50,,,,-0.17394645340883866,0.0,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_exact,y_energy_share,gravity-removed features,50,0,50,,,,0.018345539812859295,0.0,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_exact,z_energy_share,gravity-removed features,50,0,50,,,,-0.006099171613175735,0.0,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_exact,z_neg_share,gravity-removed features,50,0,50,,,,-0.23820096316566206,0.0,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_exact,dom_freq_hz,gravity-removed features,50,0,50,,,,-0.11635346215487145,0.0,not read (not on the Stage 4 shortlist)
+bottom,before_peak_median,gravity_removed_exact,spectral_centroid,gravity-removed features,50,0,50,,,,0.6370032462768734,0.0,exceeds scaling
+bottom,before_peak_median,gravity_removed_exact,spectral_entropy,gravity-removed features,50,0,50,,,,0.6444471171433479,0.0,exceeds scaling

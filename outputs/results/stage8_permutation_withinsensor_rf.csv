@@ -1,0 +1,3 @@
+shuffle,dataset,feature_set,model,scheme,random_state,n_correct,n_samples,accuracy,ci_low,ci_high,true_low,false_high,false_low,true_high,n_permutations,n_at_least_as_good,p_value,shuffled_mean,shuffled_max,floor,seconds,sensor_only_correct,sensor_only_accuracy
+within_sensors,pooled,full,rf,loocv,0,67,75,0.8933333333333333,0.8005982557973285,0.9528100482599418,34,4,4,33,999,0,0.001,0.4937470804137471,0.7466666666666667,0.5066666666666667,2074.6240664236248,43,0.5733333333333334
+within_sensors,pooled,strict,rf,loocv,0,64,75,0.8533333333333334,0.7527082855542006,0.9244445941573517,31,7,4,33,999,0,0.001,0.494280947614281,0.72,0.5066666666666667,2071.4267254322767,43,0.5733333333333334

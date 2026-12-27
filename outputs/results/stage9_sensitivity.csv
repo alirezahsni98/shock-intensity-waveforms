@@ -1,0 +1,3 @@
+logger,lr,n_bootstrap,n_at_least_as_large,p_lr,n_bootstrap_not_converged,null,fit_ok,a,loc,scale,null_log_likelihood,start,share_below_trigger
+bottom,18.39724174736004,999,521,0.522,0,exponential,True,,0.6931471805599453,1.2597094458764835,-61.54405479303673,closed_form,0.0
+top,9.71649667705757,999,557,0.558,0,exponential,True,,0.6931471805599453,1.482648201549315,-34.845745355290006,closed_form,0.0

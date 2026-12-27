@@ -1,0 +1,4 @@
+dataset,n,median_cut_g,n_low,n_high,n_ties,no_information_rate,min_g,max_g,n_dates,largest_date_cluster
+top,25,8.83,13,12,1,0.52,3.84,25.52,8,8
+bottom,50,5.41,25,25,0,0.5,2.2,28.03,13,10
+pooled,75,6.08,38,37,1,0.5066666666666667,2.2,28.03,20,12

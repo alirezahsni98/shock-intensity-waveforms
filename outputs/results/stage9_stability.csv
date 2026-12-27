@@ -1,0 +1,3 @@
+logger,ran,reason
+bottom,False,the logger did not pass the decision rule
+top,False,the logger did not pass the decision rule
